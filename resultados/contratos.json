@@ -134,9 +134,9 @@
    "grupo": "DB",
    "etapa": "Años 2 a 4",
    "titular_por_pct": 0.6246,
-   "ic_bajo": 0.5948,
-   "ic_alto": 0.6553,
-   "temporadas": 2092
+   "ic_bajo": 0.5945,
+   "ic_alto": 0.6579,
+   "temporadas": 2093
   },
   {
    "grupo": "DB",
@@ -158,9 +158,9 @@
    "grupo": "DL",
    "etapa": "Años 2 a 4",
    "titular_por_pct": 0.4653,
-   "ic_bajo": 0.4335,
-   "ic_alto": 0.5008,
-   "temporadas": 1470
+   "ic_bajo": 0.4349,
+   "ic_alto": 0.4964,
+   "temporadas": 1471
   },
   {
    "grupo": "DL",
@@ -181,34 +181,34 @@
   {
    "grupo": "LB",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.4965,
-   "ic_bajo": 0.4659,
-   "ic_alto": 0.529,
-   "temporadas": 1525
+   "titular_por_pct": 0.4978,
+   "ic_bajo": 0.4658,
+   "ic_alto": 0.5304,
+   "temporadas": 1527
   },
   {
    "grupo": "LB",
    "etapa": "Novato",
-   "titular_por_pct": 0.4909,
-   "ic_bajo": 0.4531,
-   "ic_alto": 0.531,
-   "temporadas": 621
+   "titular_por_pct": 0.4903,
+   "ic_bajo": 0.4523,
+   "ic_alto": 0.532,
+   "temporadas": 622
   },
   {
    "grupo": "OL",
    "etapa": "Año 5 en adelante",
    "titular_por_pct": 0.2398,
-   "ic_bajo": 0.2262,
-   "ic_alto": 0.2552,
-   "temporadas": 1823
+   "ic_bajo": 0.226,
+   "ic_alto": 0.2561,
+   "temporadas": 1824
   },
   {
    "grupo": "OL",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.6283,
-   "ic_bajo": 0.5928,
-   "ic_alto": 0.6659,
-   "temporadas": 1602
+   "titular_por_pct": 0.6282,
+   "ic_bajo": 0.5908,
+   "ic_alto": 0.6676,
+   "temporadas": 1605
   },
   {
    "grupo": "OL",
@@ -277,10 +277,10 @@
   {
    "grupo": "TE",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.5721,
-   "ic_bajo": 0.529,
-   "ic_alto": 0.6124,
-   "temporadas": 702
+   "titular_por_pct": 0.5718,
+   "ic_bajo": 0.5282,
+   "ic_alto": 0.6129,
+   "temporadas": 703
   },
   {
    "grupo": "TE",
@@ -294,17 +294,17 @@
    "grupo": "WR",
    "etapa": "Año 5 en adelante",
    "titular_por_pct": 0.1723,
-   "ic_bajo": 0.1601,
-   "ic_alto": 0.1865,
-   "temporadas": 1011
+   "ic_bajo": 0.161,
+   "ic_alto": 0.1851,
+   "temporadas": 1012
   },
   {
    "grupo": "WR",
    "etapa": "Años 2 a 4",
    "titular_por_pct": 0.5503,
-   "ic_bajo": 0.5152,
-   "ic_alto": 0.5918,
-   "temporadas": 1206
+   "ic_bajo": 0.5139,
+   "ic_alto": 0.5889,
+   "temporadas": 1208
   },
   {
    "grupo": "WR",

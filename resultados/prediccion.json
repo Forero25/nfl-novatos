@@ -1,78 +1,78 @@
 {
- "n": 3311,
+ "n": 3313,
  "clases": [
   2013,
   2022
  ],
- "tasa": 0.2283,
- "n_evaluados": 2014,
+ "tasa": 0.2282,
+ "n_evaluados": 2015,
  "metricas": [
   {
    "modelo": "Tasa base",
    "auc": 0.5,
    "brier": 0.1762,
-   "log_loss": 0.5373
+   "log_loss": 0.5372
   },
   {
    "modelo": "Solo draft (logística)",
-   "auc": 0.8385,
+   "auc": 0.8386,
    "brier": 0.1262,
-   "log_loss": 0.3994
+   "log_loss": 0.3992
   },
   {
    "modelo": "Draft + novato (logística)",
-   "auc": 0.8871,
+   "auc": 0.8872,
    "brier": 0.1082,
-   "log_loss": 0.3466
+   "log_loss": 0.3464
   },
   {
    "modelo": "Draft + novato (boosting)",
-   "auc": 0.8689,
-   "brier": 0.114,
-   "log_loss": 0.366
+   "auc": 0.8678,
+   "brier": 0.1146,
+   "log_loss": 0.3676
   },
   {
    "modelo": "Solo novato (logística)",
-   "auc": 0.8693,
+   "auc": 0.8694,
    "brier": 0.1144,
-   "log_loss": 0.3652
+   "log_loss": 0.365
   }
  ],
  "dif_auc_novato_vs_draft": {
   "dif": 0.0486,
   "ic_bajo": 0.0367,
-  "ic_alto": 0.0602
+  "ic_alto": 0.0606
  },
  "dif_auc_boosting_vs_logistica": {
-  "dif": -0.0182,
-  "ic_bajo": -0.0274,
-  "ic_alto": -0.0097
+  "dif": -0.0194,
+  "ic_bajo": -0.0291,
+  "ic_alto": -0.0103
  },
  "calibracion": [
   {
-   "predicho": 0.0166,
+   "predicho": 0.0165,
    "observado": 0.005,
    "n": 202
   },
   {
-   "predicho": 0.0306,
+   "predicho": 0.0305,
    "observado": 0.0149,
    "n": 201
   },
   {
-   "predicho": 0.045,
-   "observado": 0.0199,
-   "n": 201
-  },
-  {
-   "predicho": 0.0641,
-   "observado": 0.0446,
+   "predicho": 0.0449,
+   "observado": 0.0198,
    "n": 202
   },
   {
-   "predicho": 0.093,
-   "observado": 0.0995,
+   "predicho": 0.0639,
+   "observado": 0.0398,
    "n": 201
+  },
+  {
+   "predicho": 0.0928,
+   "observado": 0.104,
+   "n": 202
   },
   {
    "predicho": 0.1323,
@@ -80,14 +80,14 @@
    "n": 201
   },
   {
-   "predicho": 0.2023,
-   "observado": 0.203,
-   "n": 202
+   "predicho": 0.2021,
+   "observado": 0.199,
+   "n": 201
   },
   {
-   "predicho": 0.3273,
-   "observado": 0.403,
-   "n": 201
+   "predicho": 0.3269,
+   "observado": 0.4059,
+   "n": 202
   },
   {
    "predicho": 0.5347,
@@ -95,7 +95,7 @@
    "n": 201
   },
   {
-   "predicho": 0.8501,
+   "predicho": 0.8502,
    "observado": 0.802,
    "n": 202
   }
@@ -138,8 +138,8 @@
   },
   {
    "ronda_g": "No drafteado",
-   "n": 1218,
-   "tasa": 0.064
+   "n": 1220,
+   "tasa": 0.0639
   }
  ],
  "por_participacion": [
@@ -150,8 +150,8 @@
   },
   {
    "tramo": "0-25 %",
-   "n": 1897,
-   "tasa": 0.0907
+   "n": 1899,
+   "tasa": 0.0906
   },
   {
    "tramo": "25-50 %",
@@ -174,7 +174,7 @@
    "grupo": "WR",
    "pick": 10,
    "participacion": 0.1,
-   "prob": 0.4944
+   "prob": 0.4943
   },
   {
    "grupo": "WR",
@@ -192,211 +192,211 @@
    "grupo": "WR",
    "pick": 32,
    "participacion": 0.1,
-   "prob": 0.3146
+   "prob": 0.3145
   },
   {
    "grupo": "WR",
    "pick": 32,
    "participacion": 0.4,
-   "prob": 0.5739
+   "prob": 0.5738
   },
   {
    "grupo": "WR",
    "pick": 32,
    "participacion": 0.7,
-   "prob": 0.7067
+   "prob": 0.7066
   },
   {
    "grupo": "WR",
    "pick": 64,
    "participacion": 0.1,
-   "prob": 0.2263
+   "prob": 0.2262
   },
   {
    "grupo": "WR",
    "pick": 64,
    "participacion": 0.4,
-   "prob": 0.4618
+   "prob": 0.4617
   },
   {
    "grupo": "WR",
    "pick": 64,
    "participacion": 0.7,
-   "prob": 0.6056
+   "prob": 0.6054
   },
   {
    "grupo": "WR",
    "pick": 100,
    "participacion": 0.1,
-   "prob": 0.1795
+   "prob": 0.1794
   },
   {
    "grupo": "WR",
    "pick": 100,
    "participacion": 0.4,
-   "prob": 0.391
+   "prob": 0.3909
   },
   {
    "grupo": "WR",
    "pick": 100,
    "participacion": 0.7,
-   "prob": 0.5346
+   "prob": 0.5344
   },
   {
    "grupo": "WR",
    "pick": 150,
    "participacion": 0.1,
-   "prob": 0.1439
+   "prob": 0.1438
   },
   {
    "grupo": "WR",
    "pick": 150,
    "participacion": 0.4,
-   "prob": 0.3303
+   "prob": 0.3302
   },
   {
    "grupo": "WR",
    "pick": 150,
    "participacion": 0.7,
-   "prob": 0.4688
+   "prob": 0.4686
   },
   {
    "grupo": "WR",
    "pick": 220,
    "participacion": 0.1,
-   "prob": 0.1159
+   "prob": 0.1158
   },
   {
    "grupo": "WR",
    "pick": 220,
    "participacion": 0.4,
-   "prob": 0.2777
+   "prob": 0.2776
   },
   {
    "grupo": "WR",
    "pick": 220,
    "participacion": 0.7,
-   "prob": 0.4075
+   "prob": 0.4074
   },
   {
    "grupo": "OL",
    "pick": 10,
    "participacion": 0.1,
-   "prob": 0.6667
+   "prob": 0.6669
   },
   {
    "grupo": "OL",
    "pick": 10,
    "participacion": 0.4,
-   "prob": 0.8544
+   "prob": 0.8545
   },
   {
    "grupo": "OL",
    "pick": 10,
    "participacion": 0.7,
-   "prob": 0.913
+   "prob": 0.9131
   },
   {
    "grupo": "OL",
    "pick": 32,
    "participacion": 0.1,
-   "prob": 0.4842
+   "prob": 0.4844
   },
   {
    "grupo": "OL",
    "pick": 32,
    "participacion": 0.4,
-   "prob": 0.7337
+   "prob": 0.7338
   },
   {
    "grupo": "OL",
    "pick": 32,
    "participacion": 0.7,
-   "prob": 0.8313
+   "prob": 0.8314
   },
   {
    "grupo": "OL",
    "pick": 64,
    "participacion": 0.1,
-   "prob": 0.3743
+   "prob": 0.3744
   },
   {
    "grupo": "OL",
    "pick": 64,
    "participacion": 0.4,
-   "prob": 0.637
+   "prob": 0.6372
   },
   {
    "grupo": "OL",
    "pick": 64,
    "participacion": 0.7,
-   "prob": 0.7585
+   "prob": 0.7586
   },
   {
    "grupo": "OL",
    "pick": 100,
    "participacion": 0.1,
-   "prob": 0.3092
+   "prob": 0.3093
   },
   {
    "grupo": "OL",
    "pick": 100,
    "participacion": 0.4,
-   "prob": 0.5677
+   "prob": 0.5679
   },
   {
    "grupo": "OL",
    "pick": 100,
    "participacion": 0.7,
-   "prob": 0.7014
+   "prob": 0.7015
   },
   {
    "grupo": "OL",
    "pick": 150,
    "participacion": 0.1,
-   "prob": 0.2558
+   "prob": 0.256
   },
   {
    "grupo": "OL",
    "pick": 150,
    "participacion": 0.4,
-   "prob": 0.5022
+   "prob": 0.5024
   },
   {
    "grupo": "OL",
    "pick": 150,
    "participacion": 0.7,
-   "prob": 0.6435
+   "prob": 0.6436
   },
   {
    "grupo": "OL",
    "pick": 220,
    "participacion": 0.1,
-   "prob": 0.2114
+   "prob": 0.2115
   },
   {
    "grupo": "OL",
    "pick": 220,
    "participacion": 0.4,
-   "prob": 0.4402
+   "prob": 0.4404
   },
   {
    "grupo": "OL",
    "pick": 220,
    "participacion": 0.7,
-   "prob": 0.5845
+   "prob": 0.5847
   },
   {
    "grupo": "DB",
    "pick": 10,
    "participacion": 0.1,
-   "prob": 0.4906
+   "prob": 0.4907
   },
   {
    "grupo": "DB",
    "pick": 10,
    "participacion": 0.4,
-   "prob": 0.7386
+   "prob": 0.7387
   },
   {
    "grupo": "DB",
@@ -408,13 +408,13 @@
    "grupo": "DB",
    "pick": 32,
    "participacion": 0.1,
-   "prob": 0.3113
+   "prob": 0.3114
   },
   {
    "grupo": "DB",
    "pick": 32,
    "participacion": 0.4,
-   "prob": 0.5702
+   "prob": 0.5703
   },
   {
    "grupo": "DB",
@@ -432,7 +432,7 @@
    "grupo": "DB",
    "pick": 64,
    "participacion": 0.4,
-   "prob": 0.4581
+   "prob": 0.4582
   },
   {
    "grupo": "DB",
@@ -450,7 +450,7 @@
    "grupo": "DB",
    "pick": 100,
    "participacion": 0.4,
-   "prob": 0.3874
+   "prob": 0.3875
   },
   {
    "grupo": "DB",
@@ -543,7 +543,7 @@
     "grupo": "OL",
     "pick_ef": 11.0,
     "participacion": 0.7693,
-    "prob": 0.9238
+    "prob": 0.9239
    },
    {
     "nombre": "Matthew Bergeron",
@@ -567,7 +567,7 @@
     "grupo": "OL",
     "pick_ef": 36.0,
     "participacion": 1.0,
-    "prob": 0.9066
+    "prob": 0.9067
    },
    {
     "nombre": "Brian Branch",
@@ -641,7 +641,7 @@
     "grupo": "WR",
     "pick_ef": 6.0,
     "participacion": 0.797,
-    "prob": 0.9508
+    "prob": 0.9507
    },
    {
     "nombre": "Marvin Harrison Jr.",
@@ -665,7 +665,7 @@
     "grupo": "OL",
     "pick_ef": 26.0,
     "participacion": 0.958,
-    "prob": 0.9277
+    "prob": 0.9278
    },
    {
     "nombre": "Rome Odunze",
@@ -739,7 +739,7 @@
     "grupo": "OL",
     "pick_ef": 18.0,
     "participacion": 0.9626,
-    "prob": 0.9366
+    "prob": 0.9367
    },
    {
     "nombre": "Josh Conerly Jr.",
@@ -763,7 +763,7 @@
     "grupo": "OL",
     "pick_ef": 37.0,
     "participacion": 0.8985,
-    "prob": 0.9111
+    "prob": 0.9112
    },
    {
     "nombre": "Malaki Starks",
@@ -787,7 +787,7 @@
     "grupo": "OL",
     "pick_ef": 48.0,
     "participacion": 0.991,
-    "prob": 0.8855
+    "prob": 0.8856
    }
   ]
  },
@@ -822,7 +822,7 @@
    "grupo": "OL",
    "pick_ef": 153.0,
    "participacion": 0.4359,
-   "prob": 0.529
+   "prob": 0.5292
   },
   {
    "nombre": "Upton Stout",
@@ -838,7 +838,7 @@
    "grupo": "OL",
    "pick_ef": 127.0,
    "participacion": 0.2885,
-   "prob": 0.463
+   "prob": 0.4632
   },
   {
    "nombre": "Barrett Carter",
@@ -854,7 +854,7 @@
    "grupo": "DB",
    "pick_ef": 131.0,
    "participacion": 0.5484,
-   "prob": 0.4542
+   "prob": 0.4543
   }
  ]
 }
