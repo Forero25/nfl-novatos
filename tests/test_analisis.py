@@ -63,3 +63,19 @@ def test_resultados_coherentes():
     met = {x["modelo"]: x for x in p["metricas"]}
     assert met["Draft + novato (logística)"]["auc"] > met["Solo draft (logística)"]["auc"]
     assert p["dif_auc_novato_vs_draft"]["ic_bajo"] > 0
+
+
+def test_diferencia_de_auc_y_calibracion():
+    """Un predictor con señal le gana a uno de ruido con IC lejos del cero; dos predictores iguales empatan exacto.
+    Con probabilidades calibradas por construcción, cada decil observado se parece a su predicho."""
+    rng = np.random.default_rng(4)
+    n = 2000
+    senal = rng.normal(size=n)
+    p_verdad = 1 / (1 + np.exp(-(senal - 1)))
+    p = pd.DataFrame({"y": (rng.uniform(size=n) < p_verdad).astype(int), "bueno": p_verdad, "ruido": rng.uniform(size=n)})
+    r = prediccion.diferencia_auc(p, "bueno", "ruido", reps=300)
+    assert r["ic_bajo"] < r["dif"] < r["ic_alto"] and r["ic_bajo"] > 0.15
+    assert prediccion.diferencia_auc(p, "bueno", "bueno", reps=50) == {"dif": 0.0, "ic_bajo": 0.0, "ic_alto": 0.0}
+    c = prediccion.calibracion(p, "bueno")
+    assert len(c) == 10 and sum(x["n"] for x in c) == n
+    assert all(abs(x["observado"] - x["predicho"]) < 0.08 for x in c)
