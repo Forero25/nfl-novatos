@@ -11,7 +11,7 @@ Este repositorio responde con datos públicos jugada a jugada, un pipeline repro
 
 Las cifras salen de `resultados/*.json`, que el pipeline vuelve a calcular cada martes durante la temporada.
 
-- **La mejor temporada de novato en ataque fue la de Robert Griffin III en 2012**, por valor sobre reemplazo (EPA producido por encima de un suplente típico). La siguen Dak Prescott (2016) y Russell Wilson (2012). El podio no cambia si el nivel de reemplazo se define con más o menos titulares.
+- **La mejor temporada de novato en ataque fue la de Robert Griffin III en 2012**, por valor sobre reemplazo (EPA producido por encima de un suplente típico). La siguen Dak Prescott (2016) y Russell Wilson (2012). Con más o menos titulares en el nivel de reemplazo (24 o 40 QB en vez de 32) Griffin III sigue primero, pero el segundo y el tercer puesto cambian; el top 10 coincide en 10 y 8 de 10 nombres.
 - **Las métricas coinciden con los votantes:** en 9 de 16 temporadas el Novato Ofensivo del Año de la AP fue el n.º 1 de los datos, y en defensa 11 de 16 ganadores quedan entre los tres primeros.
 - **El contrato de novato es una ganga:** un QB en sus años 2 a 4 produce cerca de 19 puntos de EPA sobre reemplazo por cada 1 % del tope salarial; un veterano, cerca de 7.
 - **La temporada de novato dice más que el puesto en el draft:** para anticipar si un jugador será titular establecido, un modelo solo con lo que jugó de novato (AUC 0,87) supera a uno solo con el draft (0,84), y los dos juntos llegan a 0,89.
