@@ -8993,6 +8993,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2015,00-0030791,Gabe Ikard,C,BUF,,,False,2,4.0,0.0,,,,,,,,0.001,OL
 2015,00-0030801,Brandon Coleman,WR,NO,,,False,2,16.0,0.3962,49.0,14.844,0.3029,0.5102,14.1682,,,0.003,WR
 2015,00-0030802,Brian Dixon,CB,NO,,,False,2,16.0,0.1025,,,,,,1,3.5354,0.004,DB
+2015,00-0030805,Je'Ron Hamm,TE,WAS,,,False,2,1.0,0.0028,,,,,,,,0.0,TE
 2015,00-0030806,Nic Jacobs,TE,JAX,,,False,2,11.0,0.0875,3.0,-0.6658,-0.2219,0.3333,-0.8107,,,0.003,TE
 2015,00-0030807,Seantavius Jones,WR,NO,,,False,2,3.0,0.0046,1.0,-0.8237,-0.8237,0.0,-0.8375,,,0.0,WR
 2015,00-0030821,Allen Hurns,WR,JAX,,,False,2,15.0,0.7969,105.0,40.4025,0.3848,0.5238,38.9543,,,0.003,WR
@@ -9003,7 +9004,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2015,00-0030850,Cody Parkey,K,PHI,,,False,2,3.0,0.0,,,,,,,,0.002,ST
 2015,00-0030854,Erik Swoope,TE,IND,,,False,2,1.0,0.0055,,,,,,,,0.0,TE
 2015,00-0030855,Zurlon Tipton,RB,IND,,,False,2,10.0,0.0525,13.0,-3.2403,-0.2493,0.3077,-2.3962,,,,RB
-2015,00-0030856,Tony Washington,WR,,,,False,2,,,1.0,0.3903,0.3903,1.0,0.3765,,,0.002,WR
+2015,00-0030856,Tony Washington,WR,JAX,,,False,2,4.0,0.0203,1.0,0.3903,0.3903,1.0,0.3765,,,0.002,WR
 2015,00-0030860,Orleans Darkwa,RB,NYG,,,False,2,16.0,0.0783,41.0,-0.5595,-0.0136,0.3415,2.1026,,,0.004,RB
 2015,00-0030874,Damien Williams,RB,MIA,,,False,2,16.0,0.1456,43.0,-6.9771,-0.1623,0.3256,-4.1852,,,0.003,RB
 2015,00-0030881,Howard Jones,DE,TB,,,False,2,12.0,0.3564,,,,,,7,8.3383,0.002,DL
@@ -9406,7 +9407,6 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2015,00-0031922,Khari Lee,TE,CHI,,,False,1,16.0,0.117,3.0,-1.0492,-0.3497,0.3333,-1.1942,,,0.003,TE
 2015,00-0031923,Greg Mancz,C,HOU,,,False,1,3.0,0.0009,,,,,,,,0.003,OL
 2015,00-0031929,Carlos Thompson,LB,HOU,,,False,1,2.0,0.0,,,,,,,,0.002,LB
-2015,00-0031931,Tony Washington,WR,JAX,,,False,1,4.0,0.0203,,,,,,,,0.0,WR
 2015,00-0031932,Chandler Worthy,WR,HOU,,,False,1,3.0,0.0405,4.0,-0.3533,-0.0883,0.25,-0.4085,,,0.001,WR
 2015,00-0031933,Leonard Williams,DE,NYJ,1,6,True,1,16.0,0.7452,,,,,,9,7.4366,0.022,DL
 2015,00-0031934,Devin Smith,WR,NYJ,2,37,True,1,10.0,0.2874,28.0,-6.3104,-0.2254,0.3214,-6.6966,,,,WR
@@ -9448,6 +9448,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2015,00-0032024,Bobby Richardson,DE,NO,,,False,1,15.0,0.5393,,,,,,6,7.8387,0.003,DL
 2015,00-0032031,Kaleb Eulls,DT,NO,,,False,1,4.0,0.06,,,,,,,,0.003,DL
 2015,00-0032032,Tavaris Barnes,DE,NO,,,False,1,12.0,0.121,,,,,,,,0.003,DL
+2015,00-0032033,Yannik Cudjoe-Virgil,LB,TEN,,,False,1,2.0,0.0111,,,,,,,,0.001,LB
 2015,00-0032041,Cody Riggs,CB,TEN,,,False,1,11.0,0.157,,,,,,3,2.4397,0.003,DB
 2015,00-0032043,Quinton Spain,G,TEN,,,False,1,7.0,0.3529,,,,,,,,0.003,OL
 2015,00-0032044,J.R. Tavai,LB,TEN,,,False,1,4.0,0.0129,,,,,,1,4.6749,0.001,LB
@@ -10663,7 +10664,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2016,00-0030791,Gabe Ikard,C,BUF,,,False,3,2.0,0.0,,,,,,,,0.002,OL
 2016,00-0030801,Brandon Coleman,WR,NO,,,False,3,16.0,0.3408,38.0,9.2677,0.2439,0.6053,5.022,,,0.003,WR
 2016,00-0030802,Brian Dixon,CB,NO,,,False,3,5.0,0.0121,,,,,,,,0.0,DB
-2016,00-0030805,Je'Ron Hamm,TE,,,,False,3,,,4.0,0.9318,0.233,0.5,-0.0606,,,0.002,TE
+2016,00-0030805,Je'Ron Hamm,TE,SF,,,False,3,5.0,0.0466,4.0,0.9318,0.233,0.5,-0.0606,,,0.002,TE
 2016,00-0030821,Allen Hurns,WR,JAX,,,False,3,11.0,0.5932,76.0,-9.6566,-0.1271,0.3816,-18.148,,,0.047,WR
 2016,00-0030827,Tyler Shatley,G,JAX,,,False,3,16.0,0.2943,,,,,,,,0.003,OL
 2016,00-0030828,D.J. Tialavea,TE,ATL,,,False,3,2.0,0.0251,1.0,1.3619,1.3619,1.0,1.1138,,,0.0,TE
@@ -10671,7 +10672,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2016,00-0030832,Asante Cleveland,TE,SD,,,False,3,4.0,0.0093,,,,,,,,0.003,TE
 2016,00-0030850,Cody Parkey,K,CLE,,,False,3,14.0,0.0,,,,,,,,0.003,ST
 2016,00-0030854,Erik Swoope,TE,IND,,,False,3,16.0,0.2272,22.0,17.3152,0.7871,0.6364,11.8572,,,0.003,TE
-2016,00-0030856,Tony Washington,WR,,,,False,3,,,1.0,0.8794,0.8794,1.0,0.7676,,,0.0,WR
+2016,00-0030856,Tony Washington,WR,JAX,,,False,3,2.0,0.0251,1.0,0.8794,0.8794,1.0,0.7676,,,0.0,WR
 2016,00-0030860,Orleans Darkwa,RB,NYG,,,False,3,10.0,0.0587,34.0,-2.5781,-0.0758,0.3235,-0.1703,,,0.004,RB
 2016,00-0030864,Anthony Johnson,DT,NYJ,,,False,3,11.0,0.1186,,,,,,1,0.5341,0.002,DL
 2016,00-0030869,Tyler Larsen,G,CAR,,,False,1,9.0,0.3324,,,,,,,,0.002,OL
@@ -11058,7 +11059,6 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2016,00-0031922,Khari Lee,TE,DET,,,False,2,8.0,0.0941,1.0,-0.6032,-0.6032,0.0,-0.8513,,,0.0,TE
 2016,00-0031923,Greg Mancz,C,HOU,,,False,2,16.0,1.0,,,,,,,,0.003,OL
 2016,00-0031930,Lynden Trail,LB,WAS,,,False,2,2.0,0.0084,,,,,,1,0.1726,0.0,LB
-2016,00-0031931,Tony Washington,WR,JAX,,,False,2,2.0,0.0251,,,,,,,,0.002,WR
 2016,00-0031933,Leonard Williams,DE,NYJ,1,6,True,2,16.0,0.8369,,,,,,16,15.9688,0.027,DL
 2016,00-0031934,Devin Smith,WR,NYJ,2,37,True,2,4.0,0.0326,3.0,-0.9255,-0.3085,0.3333,-1.2607,,,,WR
 2016,00-0031935,Preston Smith,LB,WAS,2,38,True,2,16.0,0.7174,,,,,,12,17.4533,0.008,LB
@@ -14887,7 +14887,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2018,00-0033046,Jihad Ward,DE,IND,2,44,True,3,6.0,0.1365,,,,,,3,2.0076,0.002,DL
 2018,00-0033047,Anthony Brown,CB,DAL,6,189,True,3,15.0,0.6541,,,,,,11,15.9844,0.004,DB
 2018,00-0033048,Kavon Frazier,SS,DAL,6,212,True,3,16.0,0.1754,,,,,,3,3.2034,0.004,DB
-2018,00-0033049,Darius Jackson,RB,,6,216,True,3,,,7.0,-1.7466,-0.2495,0.0,-1.2268,,,0.0,RB
+2018,00-0033049,Darius Jackson,RB,DAL,6,216,True,3,4.0,0.017,7.0,-1.7466,-0.2495,0.0,-1.2268,,,0.0,RB
 2018,00-0033050,Xavien Howard,CB,MIA,2,38,True,3,12.0,0.7612,,,,,,13,23.9366,0.009,DB
 2018,00-0033051,David Onyemata,DT,NO,4,120,True,3,16.0,0.5839,,,,,,7,5.8368,0.004,DL
 2018,00-0033052,Jaylon Smith,LB,DAL,2,34,True,3,16.0,0.9252,,,,,,13,18.5176,0.01,LB
@@ -15442,7 +15442,6 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2018,00-0034514,Levi Wallace,CB,BUF,,,False,1,7.0,0.3934,,,,,,4,2.0714,0.001,DB
 2018,00-0034515,Dee Delaney,SS,JAX,,,False,1,2.0,0.0009,,,,,,,,0.0,DB
 2018,00-0034516,Tre Herndon,CB,JAX,,,False,1,11.0,0.0815,,,,,,,,0.002,DB
-2018,00-0034519,Darius Jackson,RB,DAL,,,False,1,4.0,0.017,,,,,,,,,RB
 2018,00-0034520,Lyndon Johnson,DT,JAX,,,False,1,3.0,0.0322,,,,,,1,0.6649,0.0,DL
 2018,00-0034521,Allen Lazard,WR,GB,,,False,1,1.0,0.0009,1.0,0.2397,0.2397,1.0,0.0769,,,0.0,WR
 2018,00-0034523,Quenton Meeks,CB,JAX,,,False,1,8.0,0.0446,,,,,,2,1.5625,,DB
@@ -17016,6 +17015,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2019,00-0034319,Deon Yelder,TE,KC,,,False,2,9.0,0.0439,4.0,1.9648,0.4912,0.5,1.2065,,,0.003,TE
 2019,00-0034320,Kentavius Street,DE,SF,4,128,True,2,3.0,0.0356,,,,,,1,1.6564,0.002,DL
 2019,00-0034325,Taylor Stallworth,NT,NO,,,False,2,4.0,0.0872,,,,,,,,0.001,DL
+2019,00-0034326,Robert McCray,DE,CLE,,,False,2,1.0,0.0234,,,,,,,,0.0,DL
 2019,00-0034331,Jaylen Samuels,RB,PIT,5,165,True,2,14.0,0.3381,128.0,-19.3293,-0.151,0.3672,-8.4914,,,0.003,RB
 2019,00-0034333,Daron Payne,NT,WAS,1,13,True,2,15.0,0.7109,,,,,,5,6.9918,0.017,DL
 2019,00-0034334,Troy Apke,FS,WAS,4,109,True,2,15.0,0.1969,,,,,,4,5.5462,0.004,DB
@@ -17189,7 +17189,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2019,00-0034729,Jamarco Jones,T,SEA,5,168,True,2,15.0,0.2961,,,,,,,,0.003,OL
 2019,00-0034730,Marcell Harris,SS,SF,6,184,True,2,13.0,0.3189,,,,,,6,7.0998,0.002,DB
 2019,00-0034735,Codey McElroy,WR,TB,,,False,1,1.0,0.0028,1.0,2.4445,2.4445,1.0,2.2955,,,0.0,WR
-2019,00-0034736,Steven Parker,DB,,,,False,2,,,,,,,,3,10.8224,0.003,DB
+2019,00-0034736,Steven Parker,FS,MIA,,,False,2,14.0,0.317,,,,,,3,10.8224,0.003,DB
 2019,00-0034743,Rashaan Evans,LB,TEN,1,22,True,2,16.0,0.8919,,,,,,10,9.6614,0.012,LB
 2019,00-0034744,Duke Dawson,CB,DEN,2,56,True,2,14.0,0.3235,,,,,,2,1.7409,0.004,DB
 2019,00-0034745,Tracy Walker III,FS,DET,3,82,True,2,13.0,0.7906,,,,,,14,11.8576,0.004,DB
@@ -17342,6 +17342,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2019,00-0035101,Davion Davis,WR,MIN,,,False,1,2.0,0.0028,,,,,,,,0.0,WR
 2019,00-0035102,Brandon Dillon,TE,MIN,,,False,1,1.0,0.0065,,,,,,,,0.001,TE
 2019,00-0035104,Alexander Hollins,WR,MIN,,,False,1,5.0,0.0663,4.0,0.5375,0.1344,0.5,-0.0583,,,0.001,WR
+2019,00-0035108,Nathan Meadors,CB,MIN,,,False,1,2.0,0.0103,,,,,,,,0.0,DB
 2019,00-0035112,Patrick Mekari,G,BAL,,,False,1,11.0,0.4035,,,,,,,,0.003,OL
 2019,00-0035117,Lester Cotton,G,OAK,,,False,1,1.0,0.0,,,,,,,,0.0,OL
 2019,00-0035118,Matthew Orzech,LS,JAX,,,False,1,16.0,0.0,,,,,,,,0.002,ST
@@ -18406,6 +18407,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2020,00-0032870,Aldrick Rosas,K,JAX,,,False,4,6.0,0.0,,,,,,,,0.001,ST
 2020,00-0032871,Antwaun Woods,DT,DAL,,,False,5,14.0,0.4291,,,,,,1,2.0073,0.003,DL
 2020,00-0032875,Ken Crawley,CB,NO,,,False,5,6.0,0.0103,,,,,,1,1.3844,0.003,DB
+2020,00-0032877,Marcus Henry,C,DAL,,,False,3,1.0,0.0,,,,,,,,0.001,OL
 2020,00-0032881,Tommylee Lewis,WR,NO,,,False,5,5.0,0.0214,5.0,-1.5332,-0.3066,0.2,-2.2801,,,0.0,WR
 2020,00-0032888,Karl Joseph,S,CLE,1,14,True,5,14.0,0.617,,,,,,6,8.1754,0.011,DB
 2020,00-0032889,A'Shawn Robinson,DL,LA,2,46,True,5,8.0,0.1038,,,,,,1,0.5513,0.01,DL
@@ -19015,6 +19017,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2020,00-0034729,Jamarco Jones,T,SEA,5,168,True,3,11.0,0.1787,,,,,,,,0.004,OL
 2020,00-0034730,Marcell Harris,S,SF,6,184,True,3,16.0,0.3253,,,,,,4,4.2067,0.004,DB
 2020,00-0034731,Kahlil McKenzie,DT,CIN,6,198,True,3,7.0,0.0944,,,,,,1,1.8017,0.0,DL
+2020,00-0034736,Steven Parker,DB,DAL,,,False,3,8.0,0.0729,,,,,,,,0.002,DB
 2020,00-0034743,Rashaan Evans,LB,TEN,1,22,True,3,16.0,0.8349,,,,,,7,3.8201,0.014,LB
 2020,00-0034744,Duke Dawson,CB,DEN,2,56,True,3,12.0,0.0645,,,,,,,,0.004,DB
 2020,00-0034745,Tracy Walker III,DB,DET,3,82,True,3,15.0,0.7059,,,,,,9,7.6201,0.005,DB
@@ -19164,6 +19167,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2020,00-0035099,Khari Blasingame,FB/R,TEN,,,False,2,15.0,0.1536,,,,,,,,0.003,otro
 2020,00-0035102,Brandon Dillon,TE,MIN,,,False,2,3.0,0.0112,1.0,-0.2989,-0.2989,0.0,-0.4063,,,0.001,TE
 2020,00-0035103,Otaro Alaka,LB,BAL,,,False,2,5.0,0.0,,,,,,,,0.003,LB
+2020,00-0035108,Nathan Meadors,DB,MIN,,,False,2,1.0,0.0,,,,,,,,0.001,DB
 2020,00-0035112,Patrick Mekari,G/C,BAL,,,False,2,14.0,0.5147,,,,,,,,0.003,otro
 2020,00-0035120,Keelan Doss,WR,LV,,,False,2,1.0,0.0028,,,,,,,,0.001,WR
 2020,00-0035125,Alec Ingold,FB,LV,,,False,2,16.0,0.215,20.0,4.9257,0.2463,0.6,5.9456,,,0.003,RB
@@ -19188,7 +19192,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2020,00-0035155,Mark Fields,CB,MIN,,,False,2,4.0,0.0187,,,,,,,,0.0,DB
 2020,00-0035156,Jack Fox,P,DET,,,False,2,16.0,0.0,,,,,,,,0.003,ST
 2020,00-0035157,Darius Harris,LB,KC,,,False,2,4.0,0.1178,,,,,,1,0.7153,0.002,LB
-2020,00-0035161,John Lovett,FB,,,,False,2,,,3.0,-0.9942,-0.3314,0.0,-0.8412,,,0.002,RB
+2020,00-0035161,John Lovett,TE,GB,,,False,2,8.0,0.0419,3.0,-0.9942,-0.3314,0.0,-1.3163,,,0.002,TE
 2020,00-0035166,Azeez Al-Shaair,LB,SF,,,False,2,16.0,0.2851,,,,,,3,4.503,0.003,LB
 2020,00-0035181,Darrius Shepherd,WR,GB,,,False,2,8.0,0.1294,8.0,0.8638,0.108,0.375,-0.3312,,,,WR
 2020,00-0035184,Devine Ozigbo,RB,JAX,,,False,2,8.0,0.0251,10.0,-4.7445,-0.4744,0.3,-4.2345,,,0.003,RB
@@ -19556,6 +19560,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2020,00-0036114,A.J. Green,CB,CLE,,,False,1,2.0,0.0009,,,,,,,,0.001,DB
 2020,00-0036116,Jameson Houston,CB,PHI,,,False,1,3.0,0.0206,,,,,,,,,DB
 2020,00-0036118,Jovante Moffatt,S,CLE,,,False,1,9.0,0.0009,,,,,,,,0.002,DB
+2020,00-0036120,Armani Taylor-Prioleau,T,CLE,,,False,1,1.0,0.0,,,,,,,,0.0,OL
 2020,00-0036124,Khalil Dorsey,CB,BAL,,,False,1,6.0,0.0047,,,,,,,,0.002,DB
 2020,00-0036126,Josh Nurse,CB,JAX,,,False,1,2.0,0.0,,,,,,,,0.001,DB
 2020,00-0036130,Nnamdi Madubuike,DT,BAL,3,71,True,1,10.0,0.2431,,,,,,2,1.9682,0.004,DL
@@ -20456,6 +20461,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2021,00-0032870,Aldrick Rosas,K,NO,,,False,5,5.0,0.0,,,,,,,,0.001,ST
 2021,00-0032871,Antwaun Woods,DT,IND,,,False,6,7.0,0.0659,,,,,,,,0.003,DL
 2021,00-0032875,Ken Crawley,CB,NO,,,False,6,6.0,0.0143,,,,,,,,0.002,DB
+2021,00-0032877,Marcus Henry,C,ARI,,,False,4,4.0,0.0035,,,,,,,,0.002,OL
 2021,00-0032881,Tommylee Lewis,WR,MIA,,,False,6,2.0,0.0027,2.0,0.1369,0.0685,0.5,-0.1299,,,0.001,WR
 2021,00-0032888,Karl Joseph,SS,PIT,1,14,True,6,2.0,0.0151,,,,,,1,0.8987,0.002,DB
 2021,00-0032889,A'Shawn Robinson,DT,LA,2,46,True,6,17.0,0.4596,,,,,,4,8.3333,0.028,DL
@@ -21003,7 +21009,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2021,00-0034730,Marcell Harris,LB,SF,6,184,True,4,15.0,0.2993,,,,,,3,5.2861,0.006,LB
 2021,00-0034731,Kahlil McKenzie,G,BAL,6,198,True,4,5.0,0.0365,,,,,,,,0.001,OL
 2021,00-0034735,Codey McElroy,TE,TB,,,False,3,2.0,0.0142,1.0,-0.7161,-0.7161,0.0,-0.9903,,,0.001,TE
-2021,00-0034736,Steven Parker,DB,,,,False,4,,,,,,,,2,1.6031,0.002,DB
+2021,00-0034736,Steven Parker,FS,NYG,,,False,4,9.0,0.0214,,,,,,2,1.6031,0.002,DB
 2021,00-0034743,Rashaan Evans,LB,TEN,1,22,True,4,12.0,0.3964,,,,,,5,7.672,0.019,LB
 2021,00-0034745,Tracy Walker III,FS,DET,3,82,True,4,15.0,0.7856,,,,,,9,8.0127,0.012,DB
 2021,00-0034746,Maurice Hurst,DT,SF,5,140,True,4,2.0,0.0365,,,,,,1,0.6691,0.005,DL
@@ -21454,7 +21460,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2021,00-0035883,Maurice Ffrench,WR,LAC,,,False,2,3.0,0.0018,1.0,-0.2304,-0.2304,0.0,-0.3638,,,0.001,WR
 2021,00-0035889,Tommy Townsend,P,KC,,,False,2,16.0,0.0,,,,,,,,0.004,ST
 2021,00-0035890,Tershawn Wharton,DT,KC,,,False,2,17.0,0.4471,,,,,,5,13.4841,0.004,DL
-2021,00-0035891,Cody White,WR,,,,False,2,,,6.0,1.9401,0.3234,0.6667,1.1395,,,0.004,WR
+2021,00-0035891,Cody White,WR,PIT,,,False,2,15.0,0.0683,6.0,1.9401,0.3234,0.6667,1.1395,,,0.004,WR
 2021,00-0035895,Joe Bachie,LB,CIN,,,False,2,9.0,0.1425,,,,,,1,0.2111,0.002,LB
 2021,00-0035898,Darius Bradwell,RB,LAC,,,False,2,2.0,0.0062,1.0,-0.3889,-0.3889,0.0,-0.3446,,,0.001,RB
 2021,00-0035900,Cole Christiansen,LB,LAC,,,False,2,3.0,0.0,,,,,,,,0.001,LB
@@ -21533,6 +21539,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2021,00-0036110,Ja'Marcus Bradley,WR,CLE,,,False,2,5.0,0.07,4.0,3.1309,0.7827,0.5,2.5972,,,0.001,WR
 2021,00-0036114,A.J. Green,CB,CLE,,,False,2,12.0,0.1568,,,,,,6,3.218,0.003,DB
 2021,00-0036118,Jovante Moffatt,SS,CLE,,,False,2,5.0,0.0481,,,,,,,,0.002,DB
+2021,00-0036120,Armani Taylor-Prioleau,T,CLE,,,False,2,2.0,0.0,,,,,,,,0.0,OL
 2021,00-0036127,Nigel Warrior,DB,SEA,,,False,2,4.0,0.0169,,,,,,,,0.003,DB
 2021,00-0036130,Nnamdi Madubuike,DT,BAL,3,71,True,2,15.0,0.4311,,,,,,9,7.1355,0.006,DL
 2021,00-0036131,Solomon Kindley,G,MIA,4,111,True,2,16.0,0.1099,,,,,,,,0.005,OL
@@ -23380,11 +23387,13 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2022,00-0035881,Yasir Durant,G,NO,,,False,3,1.0,0.0018,,,,,,,,0.0,OL
 2022,00-0035889,Tommy Townsend,P,KC,,,False,3,17.0,0.0,,,,,,,,0.004,ST
 2022,00-0035890,Tershawn Wharton,DT,KC,,,False,3,5.0,0.1336,,,,,,1,0.6151,0.003,DL
-2022,00-0035891,Cody White,WR,,,,False,3,,,1.0,-0.3774,-0.3774,0.0,-0.5227,,,0.001,WR
+2022,00-0035891,Cody White,WR,PIT,,,False,3,1.0,0.0089,1.0,-0.3774,-0.3774,0.0,-0.5227,,,0.001,WR
+2022,00-0035892,Darryl Williams,C,JAX,,,False,3,1.0,0.0,,,,,,,,0.001,OL
 2022,00-0035895,Joe Bachie,LB,CIN,,,False,3,10.0,0.0117,,,,,,,,0.004,LB
 2022,00-0035900,Cole Christiansen,LB,KC,,,False,3,1.0,0.0,,,,,,,,0.001,LB
 2022,00-0035903,Joe Gaziano,DE,LAC,,,False,3,5.0,0.1022,,,,,,1,1.1687,0.002,DL
 2022,00-0035910,T.J. Smith,DT,MIN,,,False,3,1.0,0.0197,,,,,,1,1.0367,0.001,DL
+2022,00-0035916,T.J. Carter,DE,LA,,,False,1,2.0,0.0045,,,,,,,,,DL
 2022,00-0035924,Jonathan Ward,RB,ARI,,,False,3,8.0,0.0089,8.0,-1.2639,-0.158,0.25,-0.8308,,,0.0,RB
 2022,00-0035925,Jarren Williams,DB,DET,,,False,3,2.0,0.0,,,,,,,,0.001,DB
 2022,00-0035927,Breiden Fehoko,NT,LAC,,,False,3,9.0,0.2502,,,,,,1,0.7648,0.002,DL
@@ -23432,6 +23441,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2022,00-0036105,Nick Leverett,G,TB,,,False,3,11.0,0.6796,,,,,,,,0.004,OL
 2022,00-0036114,A.J. Green,CB,CLE,,,False,3,17.0,0.1264,,,,,,1,1.9925,0.004,DB
 2022,00-0036118,Jovante Moffatt,SS,ATL,,,False,3,3.0,0.0,,,,,,,,0.002,DB
+2022,00-0036120,Armani Taylor-Prioleau,T,DAL,,,False,3,1.0,0.0,,,,,,,,0.001,OL
 2022,00-0036123,Brandon Walton,G,TB,,,False,3,11.0,0.2092,,,,,,,,0.003,OL
 2022,00-0036130,Nnamdi Madubuike,DT,BAL,3,71,True,3,17.0,0.5874,,,,,,13,11.055,0.006,DL
 2022,00-0036132,Ben Bredeson,G,NYG,4,143,True,3,11.0,0.4838,,,,,,,,0.004,OL
@@ -23933,6 +23943,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2022,00-0037043,Amare Barno,DE,CAR,6,189,True,1,9.0,0.0457,,,,,,3,4.0856,0.004,DL
 2022,00-0037046,Donovan Jeter,NT,WAS,,,False,1,1.0,0.0161,,,,,,,,,DL
 2022,00-0037051,Elijah Garcia,DT,DEN,,,False,1,2.0,0.0161,,,,,,,,0.001,DL
+2022,00-0037052,T.J. Carter,DB,LA,,,False,1,2.0,0.0054,,,,,,,,0.001,DB
 2022,00-0037055,Lance McCutcheon,WR,LA,,,False,1,10.0,0.0501,5.0,-3.3608,-0.6722,0.0,-4.0875,,,0.004,WR
 2022,00-0037057,Keir Thomas,LB,LA,,,False,1,8.0,0.0637,,,,,,2,2.0247,0.001,LB
 2022,00-0037061,De'Shaan Dixon,LB,JAX,,,False,1,3.0,0.0036,,,,,,,,0.003,LB
@@ -26168,7 +26179,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2023,00-0038549,DJ Turner II,CB,CIN,2,60,True,1,17.0,0.7442,,,,,,9,7.9562,0.005,DB
 2023,00-0038551,Kendre Miller,RB,NO,3,71,True,1,8.0,0.1,52.0,1.9644,0.0378,0.4423,6.9931,,,0.005,RB
 2023,00-0038552,Riley Moss,CB,DEN,3,83,True,1,14.0,0.0206,,,,,,,,0.004,DB
-2023,00-0038553,Daiyan Henley,LB,LAC,3,85,True,1,15.0,0.0476,,,,,,,,,LB
+2023,00-0038553,Daiyan Henley,LB,LAC,3,85,True,1,15.0,0.0476,,,,,,,,0.004,LB
 2023,00-0038554,Ji'Ayir Brown,SS,SF,3,87,True,1,15.0,0.3546,,,,,,4,7.0584,0.004,DB
 2023,00-0038555,Tank Bigsby,RB,JAX,3,88,True,1,17.0,0.1258,55.0,-22.3058,-0.4056,0.3455,-16.987,,,0.004,RB
 2023,00-0038557,Dorian Williams,LB,BUF,3,91,True,1,17.0,0.1894,,,,,,1,0.6507,0.004,LB
@@ -27237,7 +27248,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2024,00-0035860,Tony Jones,RB,ARI,,,False,5,1.0,0.0045,4.0,2.5998,0.65,0.25,2.8791,,,0.0,RB
 2024,00-0035889,Tommy Townsend,P,HOU,,,False,5,17.0,0.0,,,,,,,,0.009,ST
 2024,00-0035890,Tershawn Wharton,DT,KC,,,False,5,17.0,0.6034,,,,,,10,13.6943,0.005,DL
-2024,00-0035891,Cody White,WR,,,,False,5,,,3.0,2.3589,0.7863,0.6667,2.1374,,,0.002,WR
+2024,00-0035891,Cody White,WR,SEA,,,False,5,4.0,0.0558,3.0,2.3589,0.7863,0.6667,2.1374,,,0.002,WR
 2024,00-0035895,Joe Bachie,LB,CIN,,,False,5,12.0,0.0335,,,,,,,,0.004,LB
 2024,00-0035900,Cole Christiansen,LB,KC,,,False,5,9.0,0.0,,,,,,,,0.001,LB
 2024,00-0035903,Joe Gaziano,DE,JAX,,,False,5,3.0,0.0344,,,,,,,,0.0,DL
@@ -28042,7 +28053,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2024,00-0038550,Hendon Hooker,QB,DET,3,68,True,2,3.0,0.0297,12.0,-0.0871,-0.0073,0.4167,0.2125,,,0.005,QB
 2024,00-0038551,Kendre Miller,RB,NO,3,71,True,2,6.0,0.0936,47.0,-4.5587,-0.097,0.4681,-1.2771,,,0.005,RB
 2024,00-0038552,Riley Moss,CB,DEN,3,83,True,2,14.0,0.7554,,,,,,10,10.8965,0.005,DB
-2024,00-0038553,Daiyan Henley,LB,LAC,3,85,True,2,17.0,0.901,,,,,,14,13.4343,,LB
+2024,00-0038553,Daiyan Henley,LB,LAC,3,85,True,2,17.0,0.901,,,,,,14,13.4343,0.005,LB
 2024,00-0038554,Ji'Ayir Brown,SS,SF,3,87,True,2,17.0,0.8015,,,,,,9,10.7473,0.004,DB
 2024,00-0038555,Tank Bigsby,RB,JAX,3,88,True,2,16.0,0.3157,180.0,-3.0237,-0.0168,0.3722,9.5442,,,0.005,RB
 2024,00-0038556,DeMarvion Overshown,LB,DAL,3,90,True,2,13.0,0.6414,,,,,,12,19.4731,0.005,LB
@@ -28187,7 +28198,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2024,00-0038905,Blake Grupe,K,NO,,,False,2,17.0,0.0,,,,,,,,0.004,ST
 2024,00-0038908,Anfernee Orji,LB,NO,,,False,2,16.0,0.1321,,,,,,2,1.6064,0.003,LB
 2024,00-0038914,McClendon Curtis,G,SEA,,,False,2,4.0,0.0,,,,,,,,0.001,OL
-2024,00-0038920,John Shenker,TE,,,,False,2,,,1.0,0.2735,0.2735,1.0,0.0452,,,0.001,TE
+2024,00-0038920,John Shenker,TE,LV,,,False,2,8.0,0.0585,1.0,0.2735,0.2735,1.0,0.0452,,,0.001,TE
 2024,00-0038922,Drake Thomas,LB,SEA,,,False,2,17.0,0.0335,,,,,,1,0.4519,0.004,LB
 2024,00-0038930,Carlos Washington,RB,ATL,,,False,2,1.0,0.0,,,,,,,,0.001,RB
 2024,00-0038932,Darnell Wright,T,CHI,1,10,True,2,16.0,0.9193,,,,,,,,0.018,OL
@@ -29256,7 +29267,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2025,00-0035876,Andre Baccellia,WR,ARI,,,False,5,5.0,0.0843,4.0,-1.5752,-0.3938,0.0,-2.1118,,,0.001,WR
 2025,00-0035889,Tommy Townsend,P,HOU,,,False,6,17.0,0.0,,,,,,,,0.013,ST
 2025,00-0035890,Tershawn Wharton,DT,CAR,,,False,6,9.0,0.3739,,,,,,4,2.4644,0.023,DL
-2025,00-0035891,Cody White,WR,,,,False,6,,,4.0,4.1218,1.0304,0.75,3.5852,,,0.002,WR
+2025,00-0035891,Cody White,WR,SEA,,,False,6,10.0,0.1511,4.0,4.1218,1.0304,0.75,3.5852,,,0.002,WR
 2025,00-0035895,Joe Bachie,LB,TEN,,,False,6,15.0,0.144,,,,,,1,0.4629,0.002,LB
 2025,00-0035900,Cole Christiansen,LB,KC,,,False,6,3.0,0.0,,,,,,,,0.0,LB
 2025,00-0035933,Michael Hoecht,DE,BUF,,,False,6,2.0,0.0591,,,,,,3,6.0468,0.013,DL
@@ -29938,7 +29949,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2025,00-0038549,DJ Turner II,CB,CIN,2,60,True,3,17.0,0.8992,,,,,,21,23.0898,0.006,DB
 2025,00-0038551,Kendre Miller,RB,NO,3,71,True,3,7.0,0.1035,52.0,-2.5927,-0.0499,0.4038,0.4246,,,0.005,RB
 2025,00-0038552,Riley Moss,CB,DEN,3,83,True,3,17.0,1.0,,,,,,22,19.1849,0.005,DB
-2025,00-0038553,Daiyan Henley,LB,LAC,3,85,True,3,16.0,0.8568,,,,,,11,14.4972,,LB
+2025,00-0038553,Daiyan Henley,LB,LAC,3,85,True,3,16.0,0.8568,,,,,,11,14.4972,0.005,LB
 2025,00-0038554,Ji'Ayir Brown,S,SF,3,87,True,3,17.0,0.7395,,,,,,8,14.8611,0.004,DB
 2025,00-0038555,Tank Bigsby,RB,PHI,3,88,True,3,17.0,0.1273,67.0,6.0007,0.0896,0.4776,9.8884,,,0.004,RB
 2025,00-0038556,DeMarvion Overshown,LB,DAL,3,90,True,3,6.0,0.2013,,,,,,1,1.1591,0.005,LB
@@ -30166,7 +30177,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2025,00-0039169,Devon Witherspoon,CB,SEA,1,5,True,3,12.0,0.6656,,,,,,10,10.1249,0.03,DB
 2025,00-0039172,Jake Bates,K,DET,,,False,2,17.0,0.0,,,,,,,,0.004,ST
 2025,00-0039174,Chukwuebuka Godrick,T,KC,,,False,3,4.0,0.1703,,,,,,,,0.0,OL
-2025,00-0039176,Basil Okoye,DT,,,,False,3,,,,,,,,2,1.2778,0.002,DL
+2025,00-0039176,Basil Okoye,DL,BAL,,,False,3,12.0,0.1754,,,,,,2,1.2778,0.002,DL
 2025,00-0039178,Austin Ajiake,LB,IND,,,False,3,16.0,0.1449,,,,,,1,0.4163,0.003,LB
 2025,00-0039207,Durell Nchami,DE,IND,,,False,3,3.0,0.0305,,,,,,,,0.001,DL
 2025,00-0039229,Charlie Smyth,K,NO,,,False,2,6.0,0.0,,,,,,,,0.0,ST
@@ -30700,7 +30711,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2025,00-0040534,Ke'Shawn Williams,WR,PIT,,,False,1,11.0,0.0211,3.0,-0.3486,-0.1162,0.6667,-0.751,,,0.0,WR
 2025,00-0040541,Torricelli Simpkins III,G,NO,,,False,1,15.0,0.1639,,,,,,,,0.003,OL
 2025,00-0040546,Cobee Bryant,CB,ATL,,,False,1,7.0,0.0942,,,,,,2,1.3268,0.001,DB
-2025,00-0040547,Nate Carter,RB,,,,False,1,,,9.0,-1.3165,-0.1463,0.5556,-0.7943,,,0.003,RB
+2025,00-0040547,Nate Carter,RB,ATL,,,False,1,7.0,0.011,9.0,-1.3165,-0.1463,0.5556,-0.7943,,,0.003,RB
 2025,00-0040556,Corey Kiner,RB,ARI,,,False,1,4.0,0.0275,15.0,1.2037,0.0802,0.4667,2.0741,,,0.001,RB
 2025,00-0040557,Drew Moss,OL,SF,,,False,1,5.0,0.0,,,,,,,,0.002,OL
 2025,00-0040563,Efton Chism III,WR,NE,,,False,1,8.0,0.0843,3.0,5.58,1.86,1.0,5.1776,,,0.003,WR
@@ -31264,7 +31275,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2026,00-0035859,Blake Gillikin,P,ARI,,,False,7,13.0,0.0,,,,,,,,0.005,ST
 2026,00-0035889,Tommy Townsend,P,TEN,,,False,7,7.0,0.0,,,,,,,,0.006,ST
 2026,00-0035890,Tershawn Wharton,DT,CAR,,,False,7,8.0,0.4134,,,,,,4,4.3031,0.028,DL
-2026,00-0035891,Cody White,WR,,,,False,7,,,20.0,3.894,0.1947,0.45,1.691,,,0.001,WR
+2026,00-0035891,Cody White,WR,LV,,,False,7,12.0,0.2608,20.0,3.894,0.1947,0.45,1.691,,,0.001,WR
 2026,00-0035895,Joe Bachie,LB,DET,,,False,7,7.0,0.0012,,,,,,,,0.002,LB
 2026,00-0035900,Cole Christiansen,LB,KC,,,False,7,3.0,0.0,,,,,,,,0.0,LB
 2026,00-0035933,Michael Hoecht,LB,BUF,,,False,7,12.0,0.2566,,,,,,4,2.453,0.011,LB
@@ -31832,7 +31843,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2026,00-0038549,DJ Turner II,CB,CIN,2,60,True,4,12.0,0.8922,,,,,,7,7.4364,0.013,DB
 2026,00-0038551,Kendre Miller,RB,NO,3,71,True,4,7.0,0.164,77.0,-16.3001,-0.2117,0.2857,-9.4104,,,0.0,RB
 2026,00-0038552,Riley Moss,CB,DEN,3,83,True,4,11.0,0.7151,,,,,,10,8.0871,0.013,DB
-2026,00-0038553,Daiyan Henley,LB,LAC,3,85,True,4,9.0,0.6023,,,,,,8,8.6417,,LB
+2026,00-0038553,Daiyan Henley,LB,LAC,3,85,True,4,9.0,0.6023,,,,,,8,8.6417,0.013,LB
 2026,00-0038554,Ji'Ayir Brown,S,SF,3,87,True,4,12.0,0.8256,,,,,,9,12.5509,0.011,DB
 2026,00-0038555,Tank Bigsby,RB,PHI,3,88,True,4,4.0,0.0743,32.0,-7.2771,-0.2274,0.3438,-4.4139,,,0.005,RB
 2026,00-0038556,DeMarvion Overshown,LB,DAL,3,90,True,4,7.0,0.2388,,,,,,4,7.7191,0.005,LB
@@ -32026,7 +32037,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2026,00-0039169,Devon Witherspoon,CB,SEA,1,5,True,4,12.0,0.8565,,,,,,10,13.1846,0.049,DB
 2026,00-0039172,Jake Bates,K,DET,,,False,3,12.0,0.0,,,,,,,,0.003,ST
 2026,00-0039174,Chukwuebuka Godrick,T,MIA,,,False,4,5.0,0.1145,,,,,,,,0.003,OL
-2026,00-0039176,Basil Okoye,DT,,,,False,4,,,,,,,,2,1.4957,0.003,DL
+2026,00-0039176,Basil Okoye,DL,NYG,,,False,4,8.0,0.1366,,,,,,2,1.4957,0.003,DL
 2026,00-0039178,Austin Ajiake,LB,IND,,,False,4,10.0,0.1806,,,,,,4,2.9216,0.003,LB
 2026,00-0039229,Charlie Smyth,K,NO,,,False,3,5.0,0.0,,,,,,,,0.001,ST
 2026,00-0039232,Nate Wiggins,CB,BAL,1,30,True,3,11.0,0.8054,,,,,,8,6.9011,0.011,DB
@@ -32503,7 +32514,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2026,00-0040537,Elliott Davison,S,NE,,,False,2,3.0,0.0119,,,,,,1,1.1838,0.0,DB
 2026,00-0040539,Easton Kilty,T,NO,,,False,2,5.0,0.0012,,,,,,,,0.001,OL
 2026,00-0040541,Torricelli Simpkins III,G,CAR,,,False,2,7.0,0.0932,,,,,,,,0.003,OL
-2026,00-0040547,Nate Carter,RB,,,,False,2,,,3.0,-1.0703,-0.3568,0.3333,-0.8018,,,0.001,RB
+2026,00-0040547,Nate Carter,RB,KC,,,False,2,3.0,0.013,3.0,-1.0703,-0.3568,0.3333,-0.8018,,,0.001,RB
 2026,00-0040556,Corey Kiner,RB,NE,,,False,2,12.0,0.1499,75.0,-6.5071,-0.0868,0.44,0.2037,,,0.003,RB
 2026,00-0040560,Sebastian Valdez,DL,SF,,,False,2,10.0,0.3041,,,,,,2,1.8005,0.002,DL
 2026,00-0040563,Efton Chism III,WR,NE,,,False,2,11.0,0.3847,28.0,5.6093,0.2003,0.6071,2.525,,,0.003,WR
@@ -32883,7 +32894,7 @@ temporada,jugador,nombre,posicion,equipo,ronda,pick,drafteado,anio_carrera,parti
 2026,00-0041561,Carson Beck,QB,ARI,3,65,True,1,1.0,0.0413,24.0,-16.0276,-0.6678,0.2917,-15.3912,,,,QB
 2026,00-0041562,Fernando Mendoza,QB,LV,1,1,True,1,4.0,0.2289,120.0,-4.9226,-0.041,0.375,-1.7409,,,,QB
 2026,00-0041563,Jermod McCoy,CB,LV,4,101,True,1,10.0,0.202,,,,,,3,3.1047,,DB
-2026,00-0041564,Riley Wilson,LB,ARI,,,False,1,1.0,0.0,,,,,,,,,LB
+2026,00-0041564,Riley Wilson III,LB,ARI,,,False,1,1.0,0.0,,,,,,,,,LB
 2026,00-0041569,Gabe Jacas,LB,NE,2,55,True,1,12.0,0.5203,,,,,,8,6.9142,,LB
 2026,00-0041579,Seydou Traore,TE,MIA,5,180,True,1,12.0,0.0496,,,,,,,,,TE
 2026,00-0041581,Brett Thorson,P,MIN,,,False,1,10.0,0.0,,,,,,,,,ST

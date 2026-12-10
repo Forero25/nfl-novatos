@@ -43,11 +43,11 @@
   {
    "grupo": "RB",
    "etapa": "Años 2 a 4",
-   "valor_por_pct": 5.0318,
-   "ic_bajo": 3.4281,
-   "ic_alto": 6.6235,
-   "temporadas": 856,
-   "jugadores": 408,
+   "valor_por_pct": 5.0356,
+   "ic_bajo": 3.4462,
+   "ic_alto": 6.6523,
+   "temporadas": 855,
+   "jugadores": 407,
    "pct_cap_mediano": 0.4
   },
   {
@@ -73,11 +73,11 @@
   {
    "grupo": "TE",
    "etapa": "Años 2 a 4",
-   "valor_por_pct": -0.5126,
-   "ic_bajo": -1.8696,
-   "ic_alto": 0.9822,
-   "temporadas": 640,
-   "jugadores": 314,
+   "valor_por_pct": -0.516,
+   "ic_bajo": -1.8958,
+   "ic_alto": 0.7405,
+   "temporadas": 641,
+   "jugadores": 315,
    "pct_cap_mediano": 0.4
   },
   {
@@ -133,18 +133,18 @@
   {
    "grupo": "DB",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.6246,
-   "ic_bajo": 0.5945,
-   "ic_alto": 0.6579,
-   "temporadas": 2093
+   "titular_por_pct": 0.6245,
+   "ic_bajo": 0.5922,
+   "ic_alto": 0.6612,
+   "temporadas": 2097
   },
   {
    "grupo": "DB",
    "etapa": "Novato",
-   "titular_por_pct": 0.6612,
-   "ic_bajo": 0.6182,
-   "ic_alto": 0.7019,
-   "temporadas": 861
+   "titular_por_pct": 0.661,
+   "ic_bajo": 0.6193,
+   "ic_alto": 0.7008,
+   "temporadas": 862
   },
   {
    "grupo": "DL",
@@ -157,10 +157,10 @@
   {
    "grupo": "DL",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.4653,
-   "ic_bajo": 0.4349,
-   "ic_alto": 0.4964,
-   "temporadas": 1471
+   "titular_por_pct": 0.4654,
+   "ic_bajo": 0.435,
+   "ic_alto": 0.5,
+   "temporadas": 1472
   },
   {
    "grupo": "DL",
@@ -181,18 +181,18 @@
   {
    "grupo": "LB",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.4965,
-   "ic_bajo": 0.4659,
-   "ic_alto": 0.529,
-   "temporadas": 1525
+   "titular_por_pct": 0.4978,
+   "ic_bajo": 0.4658,
+   "ic_alto": 0.5304,
+   "temporadas": 1527
   },
   {
    "grupo": "LB",
    "etapa": "Novato",
-   "titular_por_pct": 0.4909,
-   "ic_bajo": 0.4531,
-   "ic_alto": 0.531,
-   "temporadas": 621
+   "titular_por_pct": 0.4901,
+   "ic_bajo": 0.4512,
+   "ic_alto": 0.532,
+   "temporadas": 623
   },
   {
    "grupo": "OL",
@@ -205,10 +205,10 @@
   {
    "grupo": "OL",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.6282,
-   "ic_bajo": 0.5908,
-   "ic_alto": 0.6676,
-   "temporadas": 1605
+   "titular_por_pct": 0.6279,
+   "ic_bajo": 0.5903,
+   "ic_alto": 0.6668,
+   "temporadas": 1609
   },
   {
    "grupo": "OL",
@@ -261,10 +261,10 @@
   {
    "grupo": "RB",
    "etapa": "Novato",
-   "titular_por_pct": 0.4554,
-   "ic_bajo": 0.4174,
-   "ic_alto": 0.497,
-   "temporadas": 376
+   "titular_por_pct": 0.4545,
+   "ic_bajo": 0.4133,
+   "ic_alto": 0.4989,
+   "temporadas": 377
   },
   {
    "grupo": "TE",
@@ -277,10 +277,10 @@
   {
    "grupo": "TE",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.5718,
-   "ic_bajo": 0.5282,
-   "ic_alto": 0.6129,
-   "temporadas": 703
+   "titular_por_pct": 0.5714,
+   "ic_bajo": 0.5284,
+   "ic_alto": 0.6132,
+   "temporadas": 706
   },
   {
    "grupo": "TE",
@@ -293,18 +293,18 @@
   {
    "grupo": "WR",
    "etapa": "Año 5 en adelante",
-   "titular_por_pct": 0.1723,
-   "ic_bajo": 0.161,
-   "ic_alto": 0.1851,
-   "temporadas": 1012
+   "titular_por_pct": 0.1724,
+   "ic_bajo": 0.1614,
+   "ic_alto": 0.1873,
+   "temporadas": 1014
   },
   {
    "grupo": "WR",
    "etapa": "Años 2 a 4",
-   "titular_por_pct": 0.5503,
-   "ic_bajo": 0.5139,
-   "ic_alto": 0.5889,
-   "temporadas": 1208
+   "titular_por_pct": 0.55,
+   "ic_bajo": 0.5118,
+   "ic_alto": 0.5933,
+   "temporadas": 1210
   },
   {
    "grupo": "WR",

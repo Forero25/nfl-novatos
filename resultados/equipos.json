@@ -13,7 +13,7 @@
    },
    {
     "temporada": 2015,
-    "ataque": 0.1042,
+    "ataque": 0.1041,
     "defensa": 0.0991
    },
    {
@@ -28,7 +28,7 @@
    },
    {
     "temporada": 2018,
-    "ataque": 0.1101,
+    "ataque": 0.11,
     "defensa": 0.1173
    },
    {
@@ -63,7 +63,7 @@
    },
    {
     "temporada": 2025,
-    "ataque": 0.118,
+    "ataque": 0.1181,
     "defensa": 0.109
    },
    {
@@ -161,27 +161,27 @@
  },
  "resultados": {
   "mismo_anio_simple": {
-   "coef": -5.3949,
-   "ee": 0.5576,
+   "coef": -5.3951,
+   "ee": 0.5575,
    "p": 0.0,
-   "ic_bajo": -6.4877,
-   "ic_alto": -4.3021,
+   "ic_bajo": -6.4878,
+   "ic_alto": -4.3025,
    "n": 402
   },
   "mismo_anio_controles": {
-   "coef": -4.076,
-   "ee": 0.583,
+   "coef": -4.0761,
+   "ee": 0.5829,
    "p": 0.0,
-   "ic_bajo": -5.2187,
-   "ic_alto": -2.9333,
+   "ic_bajo": -5.2185,
+   "ic_alto": -2.9336,
    "n": 402
   },
   "anio_siguiente": {
-   "coef": 0.6185,
-   "ee": 0.7539,
-   "p": 0.412,
-   "ic_bajo": -0.8591,
-   "ic_alto": 2.0962,
+   "coef": 0.618,
+   "ee": 0.7536,
+   "p": 0.4122,
+   "ic_bajo": -0.859,
+   "ic_alto": 2.0949,
    "n": 370
   },
   "descriptivo": {
