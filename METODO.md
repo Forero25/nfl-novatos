@@ -71,5 +71,5 @@ siguiente, con efectos fijos de equipo y de temporada, controlando por la difere
 
 ## 8. Arquitectura y reproducibilidad
 
-Python descarga, dbt transforma en DuckDB (22 pruebas: unicidad y rangos), Python analiza (pytest: 5 pruebas). Todo en Docker, corrido por
+Python descarga, dbt transforma en DuckDB (22 pruebas: unicidad y rangos), Python analiza (pytest: 16 pruebas, con datos simulados donde no hace falta la base). Todo en Docker, corrido por
 GitHub Actions cada martes. Los resultados son deterministas: consultas con orden explícito, semillas fijas y redondeo.
