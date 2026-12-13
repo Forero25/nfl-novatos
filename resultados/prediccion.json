@@ -29,7 +29,7 @@
    "modelo": "Draft + novato (boosting)",
    "auc": 0.8684,
    "brier": 0.114,
-   "log_loss": 0.3662
+   "log_loss": 0.3661
   },
   {
    "modelo": "Solo novato (logística)",
@@ -46,7 +46,7 @@
  "dif_auc_boosting_vs_logistica": {
   "dif": -0.0189,
   "ic_bajo": -0.0276,
-  "ic_alto": -0.0098
+  "ic_alto": -0.0097
  },
  "calibracion": [
   {
@@ -186,7 +186,7 @@
    "grupo": "WR",
    "pick": 10,
    "participacion": 0.7,
-   "prob": 0.8369
+   "prob": 0.8368
   },
   {
    "grupo": "WR",
@@ -312,7 +312,7 @@
    "grupo": "OL",
    "pick": 32,
    "participacion": 0.7,
-   "prob": 0.8314
+   "prob": 0.8313
   },
   {
    "grupo": "OL",
@@ -348,7 +348,7 @@
    "grupo": "OL",
    "pick": 100,
    "participacion": 0.7,
-   "prob": 0.7016
+   "prob": 0.7015
   },
   {
    "grupo": "OL",
@@ -402,7 +402,7 @@
    "grupo": "DB",
    "pick": 10,
    "participacion": 0.7,
-   "prob": 0.8346
+   "prob": 0.8345
   },
   {
    "grupo": "DB",
@@ -551,7 +551,7 @@
     "grupo": "OL",
     "pick_ef": 38.0,
     "participacion": 1.0,
-    "prob": 0.9084
+    "prob": 0.9083
    },
    {
     "nombre": "Broderick Jones",
@@ -673,7 +673,7 @@
     "grupo": "WR",
     "pick_ef": 9.0,
     "participacion": 0.8582,
-    "prob": 0.9158
+    "prob": 0.9157
    },
    {
     "nombre": "Amarius Mims",
