@@ -3,8 +3,8 @@
 ¿Quién fue el mejor novato de la NFL desde 2010, cuánto valen los novatos para sus equipos y qué anticipa su primera temporada?
 Este repositorio responde con datos públicos jugada a jugada, un pipeline reproducible y una app interactiva.
 
-- **Artículo:** [nicolasforero.pages.dev/escritos/nfl-novatos](https://nicolasforero.pages.dev/escritos/nfl-novatos/)
-- **App interactiva** (Shiny for Python): `app.py`, publicada en Posit Connect Cloud.
+- **Artículo:** [en español](https://nicolasforero.pages.dev/escritos/nfl-novatos/) y [en inglés](https://nicolasforero.pages.dev/en/writing/nfl-rookies/)
+- **App interactiva** (Shiny for Python): `app.py`, publicada en [Posit Connect Cloud](https://01a1f572-c957-93d8-dd0b-4b8ee205d270.share.connect.posit.cloud/).
 - **Método detallado:** [METODO.md](METODO.md)
 
 ## Lo que encontré
