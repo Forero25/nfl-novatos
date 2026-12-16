@@ -17,7 +17,7 @@
    "epa_destacado": null,
    "snaps_def": null,
    "pct_cap": 0.032,
-   "epa_jugada_enc": 0.1851,
+   "epa_jugada_enc": 0.185,
    "grupo": "QB",
    "percentil_temporada": 0.9118
   },
@@ -38,7 +38,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.003,
-   "epa_jugada_enc": 0.2035,
+   "epa_jugada_enc": 0.2034,
    "grupo": "QB",
    "percentil_temporada": 0.9571
   },
@@ -248,7 +248,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.004,
-   "epa_jugada_enc": 0.1006,
+   "epa_jugada_enc": 0.1007,
    "grupo": "RB",
    "percentil_temporada": 0.9937
   },
@@ -374,7 +374,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.003,
-   "epa_jugada_enc": 0.0161,
+   "epa_jugada_enc": 0.0162,
    "grupo": "QB",
    "percentil_temporada": 0.662
   },
@@ -416,7 +416,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.029,
-   "epa_jugada_enc": 0.0235,
+   "epa_jugada_enc": 0.0236,
    "grupo": "RB",
    "percentil_temporada": 0.9882
   },
@@ -545,7 +545,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.032,
-    "epa_jugada_enc": 0.1851,
+    "epa_jugada_enc": 0.185,
     "grupo": "QB"
    },
    {
@@ -565,7 +565,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.003,
-    "epa_jugada_enc": 0.2035,
+    "epa_jugada_enc": 0.2034,
     "grupo": "QB"
    },
    {
@@ -707,7 +707,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.1006,
+    "epa_jugada_enc": 0.1007,
     "grupo": "RB"
    },
    {
@@ -727,7 +727,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.0235,
+    "epa_jugada_enc": 0.0236,
     "grupo": "RB"
    },
    {
@@ -827,7 +827,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0236,
+    "epa_jugada_enc": 0.0237,
     "grupo": "RB"
    },
    {
@@ -847,7 +847,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.0256,
+    "epa_jugada_enc": 0.0257,
     "grupo": "RB"
    }
   ],
@@ -929,7 +929,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.007,
-    "epa_jugada_enc": 0.3039,
+    "epa_jugada_enc": 0.304,
     "grupo": "WR"
    },
    {
@@ -1009,7 +1009,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.01,
-    "epa_jugada_enc": 0.2653,
+    "epa_jugada_enc": 0.2654,
     "grupo": "WR"
    }
   ],
@@ -1031,7 +1031,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": null,
-    "epa_jugada_enc": 0.33,
+    "epa_jugada_enc": 0.3307,
     "grupo": "TE"
    },
    {
@@ -1051,7 +1051,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.017,
-    "epa_jugada_enc": 0.3041,
+    "epa_jugada_enc": 0.3046,
     "grupo": "TE"
    },
    {
@@ -1071,7 +1071,7 @@
     "epa_destacado": 0.3251,
     "snaps_def": null,
     "pct_cap": null,
-    "epa_jugada_enc": 0.277,
+    "epa_jugada_enc": 0.2774,
     "grupo": "TE"
    },
    {
@@ -1091,7 +1091,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.007,
-    "epa_jugada_enc": 0.303,
+    "epa_jugada_enc": 0.3035,
     "grupo": "TE"
    },
    {
@@ -1131,7 +1131,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": null,
-    "epa_jugada_enc": 0.2526,
+    "epa_jugada_enc": 0.2528,
     "grupo": "TE"
    },
    {
@@ -1151,7 +1151,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.008,
-    "epa_jugada_enc": 0.2423,
+    "epa_jugada_enc": 0.2424,
     "grupo": "TE"
    },
    {
@@ -1171,7 +1171,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.3173,
+    "epa_jugada_enc": 0.3179,
     "grupo": "TE"
    }
   ]
@@ -1195,7 +1195,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.003,
-    "epa_jugada_enc": 0.2035,
+    "epa_jugada_enc": 0.2034,
     "grupo": "QB"
    },
    {
@@ -1215,7 +1215,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.032,
-    "epa_jugada_enc": 0.1851,
+    "epa_jugada_enc": 0.185,
     "grupo": "QB"
    },
    {
@@ -1357,7 +1357,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.1006,
+    "epa_jugada_enc": 0.1007,
     "grupo": "RB"
    },
    {
@@ -1417,7 +1417,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.0256,
+    "epa_jugada_enc": 0.0257,
     "grupo": "RB"
    },
    {
@@ -1457,7 +1457,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0236,
+    "epa_jugada_enc": 0.0237,
     "grupo": "RB"
    },
    {
@@ -1477,7 +1477,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.0235,
+    "epa_jugada_enc": 0.0236,
     "grupo": "RB"
    },
    {
@@ -1579,7 +1579,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.007,
-    "epa_jugada_enc": 0.3039,
+    "epa_jugada_enc": 0.304,
     "grupo": "WR"
    },
    {
@@ -1619,7 +1619,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.003,
-    "epa_jugada_enc": 0.2955,
+    "epa_jugada_enc": 0.2956,
     "grupo": "WR"
    },
    {
@@ -1639,7 +1639,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.012,
-    "epa_jugada_enc": 0.2918,
+    "epa_jugada_enc": 0.2919,
     "grupo": "WR"
    },
    {
@@ -1681,7 +1681,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.017,
-    "epa_jugada_enc": 0.3041,
+    "epa_jugada_enc": 0.3046,
     "grupo": "TE"
    },
    {
@@ -1701,7 +1701,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.008,
-    "epa_jugada_enc": 0.2423,
+    "epa_jugada_enc": 0.2424,
     "grupo": "TE"
    },
    {
@@ -1721,7 +1721,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.032,
-    "epa_jugada_enc": 0.1962,
+    "epa_jugada_enc": 0.196,
     "grupo": "TE"
    },
    {
@@ -1741,7 +1741,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.011,
-    "epa_jugada_enc": 0.1707,
+    "epa_jugada_enc": 0.1704,
     "grupo": "TE"
    },
    {
@@ -1761,7 +1761,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.013,
-    "epa_jugada_enc": 0.167,
+    "epa_jugada_enc": 0.1668,
     "grupo": "TE"
    },
    {
@@ -1781,7 +1781,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.013,
-    "epa_jugada_enc": 0.1477,
+    "epa_jugada_enc": 0.1473,
     "grupo": "TE"
    },
    {
@@ -1801,7 +1801,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.1292,
+    "epa_jugada_enc": 0.1287,
     "grupo": "TE"
    },
    {
@@ -1821,7 +1821,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.012,
-    "epa_jugada_enc": 0.1286,
+    "epa_jugada_enc": 0.1281,
     "grupo": "TE"
    }
   ]
@@ -3123,15 +3123,15 @@
     "epa": 21.1315,
     "epa_jugada": 0.1704,
     "tasa_exito": 0.5081,
-    "valor_reemplazo": 30.908,
-    "participacion": 0.3929,
+    "valor_reemplazo": 31.1231,
+    "participacion": 0.4069,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": 0.0282,
+    "epa_jugada_enc": 0.0283,
     "grupo": "RB",
-    "ritmo_17": 40.4182
+    "ritmo_17": 40.6995
    },
    {
     "temporada": 2026,
@@ -3144,15 +3144,15 @@
     "epa": 31.6586,
     "epa_jugada": 0.3725,
     "tasa_exito": 0.5529,
-    "valor_reemplazo": 22.8341,
-    "participacion": 0.5864,
+    "valor_reemplazo": 21.5147,
+    "participacion": 0.6653,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": 0.259,
+    "epa_jugada_enc": 0.2591,
     "grupo": "WR",
-    "ritmo_17": 29.8599
+    "ritmo_17": 28.1346
    },
    {
     "temporada": 2026,
@@ -3165,15 +3165,15 @@
     "epa": 4.4055,
     "epa_jugada": 0.0296,
     "tasa_exito": 0.4295,
-    "valor_reemplazo": 16.1532,
-    "participacion": 0.3622,
+    "valor_reemplazo": 16.4116,
+    "participacion": 0.3963,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
     "epa_jugada_enc": -0.0148,
     "grupo": "RB",
-    "ritmo_17": 21.1234
+    "ritmo_17": 21.4613
    },
    {
     "temporada": 2026,
@@ -3186,15 +3186,15 @@
     "epa": 15.3785,
     "epa_jugada": 0.5303,
     "tasa_exito": 0.4828,
-    "valor_reemplazo": 12.3678,
-    "participacion": 0.2348,
+    "valor_reemplazo": 11.9177,
+    "participacion": 0.302,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": 0.2511,
+    "epa_jugada_enc": 0.2512,
     "grupo": "WR",
-    "ritmo_17": 16.1732
+    "ritmo_17": 15.5846
    },
    {
     "temporada": 2026,
@@ -3207,15 +3207,15 @@
     "epa": 16.6399,
     "epa_jugada": 0.3328,
     "tasa_exito": 0.54,
-    "valor_reemplazo": 11.449,
-    "participacion": 0.5062,
+    "valor_reemplazo": 10.6729,
+    "participacion": 0.591,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": 0.2347,
+    "epa_jugada_enc": 0.2349,
     "grupo": "WR",
-    "ritmo_17": 14.9718
+    "ritmo_17": 13.9569
    },
    {
     "temporada": 2026,
@@ -3228,78 +3228,15 @@
     "epa": 16.2127,
     "epa_jugada": 0.2844,
     "tasa_exito": 0.5439,
-    "valor_reemplazo": 10.2951,
-    "participacion": 0.5675,
+    "valor_reemplazo": 9.4104,
+    "participacion": 0.5674,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": 0.2265,
+    "epa_jugada_enc": 0.2267,
     "grupo": "WR",
-    "ritmo_17": 13.4628
-   },
-   {
-    "temporada": 2026,
-    "nombre": "KC Concepcion",
-    "posicion": "WR",
-    "equipo": "CLE",
-    "pick": 24,
-    "ronda": 1,
-    "jugadas": 96.0,
-    "epa": 17.1618,
-    "epa_jugada": 0.1788,
-    "tasa_exito": 0.5104,
-    "valor_reemplazo": 7.1952,
-    "participacion": 0.702,
-    "jugadas_destacadas": null,
-    "epa_destacado": null,
-    "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": 0.1995,
-    "grupo": "WR",
-    "ritmo_17": 9.4092
-   },
-   {
-    "temporada": 2026,
-    "nombre": "Caleb Douglas",
-    "posicion": "WR",
-    "equipo": "MIA",
-    "pick": 75,
-    "ronda": 3,
-    "jugadas": 64.0,
-    "epa": 13.6583,
-    "epa_jugada": 0.2134,
-    "tasa_exito": 0.5156,
-    "valor_reemplazo": 7.0139,
-    "participacion": 0.5227,
-    "jugadas_destacadas": null,
-    "epa_destacado": null,
-    "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": 0.2106,
-    "grupo": "WR",
-    "ritmo_17": 9.172
-   },
-   {
-    "temporada": 2026,
-    "nombre": "Malachi Fields",
-    "posicion": "WR",
-    "equipo": "NYG",
-    "pick": 74,
-    "ronda": 3,
-    "jugadas": 59.0,
-    "epa": 12.6111,
-    "epa_jugada": 0.2137,
-    "tasa_exito": 0.4746,
-    "valor_reemplazo": 6.4859,
-    "participacion": 0.7622,
-    "jugadas_destacadas": null,
-    "epa_destacado": null,
-    "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": 0.2106,
-    "grupo": "WR",
-    "ritmo_17": 8.4815
+    "ritmo_17": 12.3059
    },
    {
     "temporada": 2026,
@@ -3312,15 +3249,78 @@
     "epa": 1.2386,
     "epa_jugada": 0.0191,
     "tasa_exito": 0.4462,
-    "valor_reemplazo": 6.3634,
-    "participacion": 0.1876,
+    "valor_reemplazo": 6.4762,
+    "participacion": 0.1875,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": null,
-    "epa_jugada_enc": -0.0286,
+    "epa_jugada_enc": -0.0285,
     "grupo": "RB",
-    "ritmo_17": 8.3214
+    "ritmo_17": 8.4688
+   },
+   {
+    "temporada": 2026,
+    "nombre": "Josh Cameron",
+    "posicion": "WR",
+    "equipo": "JAX",
+    "pick": 191,
+    "ronda": 6,
+    "jugadas": 42.0,
+    "epa": 11.1329,
+    "epa_jugada": 0.2651,
+    "tasa_exito": 0.5238,
+    "valor_reemplazo": 6.1206,
+    "participacion": 0.4695,
+    "jugadas_destacadas": null,
+    "epa_destacado": null,
+    "snaps_def": 0.0,
+    "pct_cap": null,
+    "epa_jugada_enc": 0.2196,
+    "grupo": "WR",
+    "ritmo_17": 8.0039
+   },
+   {
+    "temporada": 2026,
+    "nombre": "Caleb Douglas",
+    "posicion": "WR",
+    "equipo": "MIA",
+    "pick": 75,
+    "ronda": 3,
+    "jugadas": 64.0,
+    "epa": 13.6583,
+    "epa_jugada": 0.2134,
+    "tasa_exito": 0.5156,
+    "valor_reemplazo": 6.0205,
+    "participacion": 0.5709,
+    "jugadas_destacadas": null,
+    "epa_destacado": null,
+    "snaps_def": 0.0,
+    "pct_cap": null,
+    "epa_jugada_enc": 0.2107,
+    "grupo": "WR",
+    "ritmo_17": 7.873
+   },
+   {
+    "temporada": 2026,
+    "nombre": "Zavion Thomas",
+    "posicion": "WR",
+    "equipo": "CHI",
+    "pick": 89,
+    "ronda": 3,
+    "jugadas": 18.0,
+    "epa": 8.067,
+    "epa_jugada": 0.4482,
+    "tasa_exito": 0.6111,
+    "valor_reemplazo": 5.9189,
+    "participacion": 0.1592,
+    "jugadas_destacadas": null,
+    "epa_destacado": null,
+    "snaps_def": 0.0,
+    "pct_cap": null,
+    "epa_jugada_enc": 0.2299,
+    "grupo": "WR",
+    "ritmo_17": 7.74
    }
   ],
   "defensivos": [
@@ -3336,10 +3336,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.671,
+    "participacion": 0.7301,
     "jugadas_destacadas": 21,
     "epa_destacado": 25.5462,
-    "snaps_def": 565.0,
+    "snaps_def": 615.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "DL",
@@ -3357,10 +3357,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8349,
+    "participacion": 0.9271,
     "jugadas_destacadas": 13,
     "epa_destacado": 18.9348,
-    "snaps_def": 703.0,
+    "snaps_def": 781.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "DB",
@@ -3378,7 +3378,7 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8812,
+    "participacion": 0.8808,
     "jugadas_destacadas": 9,
     "epa_destacado": 18.3084,
     "snaps_def": 742.0,
@@ -3399,10 +3399,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8966,
+    "participacion": 0.9675,
     "jugadas_destacadas": 12,
     "epa_destacado": 17.5004,
-    "snaps_def": 755.0,
+    "snaps_def": 815.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "LB",
@@ -3420,14 +3420,35 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.9275,
-    "jugadas_destacadas": 17,
-    "epa_destacado": 16.6978,
-    "snaps_def": 781.0,
+    "participacion": 0.9877,
+    "jugadas_destacadas": 18,
+    "epa_destacado": 17.411,
+    "snaps_def": 832.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "LB",
-    "ritmo_17": 21.8356
+    "ritmo_17": 22.7682
+   },
+   {
+    "temporada": 2026,
+    "nombre": "Brandon Cisse",
+    "posicion": "CB",
+    "equipo": "GB",
+    "pick": 52,
+    "ronda": 2,
+    "jugadas": null,
+    "epa": null,
+    "epa_jugada": null,
+    "tasa_exito": null,
+    "valor_reemplazo": null,
+    "participacion": 0.8607,
+    "jugadas_destacadas": 13,
+    "epa_destacado": 17.3879,
+    "snaps_def": 725.0,
+    "pct_cap": null,
+    "epa_jugada_enc": null,
+    "grupo": "DB",
+    "ritmo_17": 22.738
    },
    {
     "temporada": 2026,
@@ -3441,10 +3462,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8871,
+    "participacion": 0.9841,
     "jugadas_destacadas": 14,
     "epa_destacado": 16.249,
-    "snaps_def": 747.0,
+    "snaps_def": 829.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "LB",
@@ -3462,10 +3483,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.7339,
+    "participacion": 0.7977,
     "jugadas_destacadas": 13,
     "epa_destacado": 15.547,
-    "snaps_def": 618.0,
+    "snaps_def": 672.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "LB",
@@ -3483,10 +3504,10 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.3658,
+    "participacion": 0.4238,
     "jugadas_destacadas": 9,
     "epa_destacado": 15.5445,
-    "snaps_def": 308.0,
+    "snaps_def": 357.0,
     "pct_cap": null,
     "epa_jugada_enc": null,
     "grupo": "DL",
@@ -3504,7 +3525,7 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.405,
+    "participacion": 0.4048,
     "jugadas_destacadas": 8,
     "epa_destacado": 14.7363,
     "snaps_def": 341.0,
@@ -3512,27 +3533,6 @@
     "epa_jugada_enc": null,
     "grupo": "DB",
     "ritmo_17": 19.2705
-   },
-   {
-    "temporada": 2026,
-    "nombre": "Will Lee III",
-    "posicion": "CB",
-    "equipo": "CAR",
-    "pick": 129,
-    "ronda": 4,
-    "jugadas": null,
-    "epa": null,
-    "epa_jugada": null,
-    "tasa_exito": null,
-    "valor_reemplazo": null,
-    "participacion": 0.6639,
-    "jugadas_destacadas": 13,
-    "epa_destacado": 13.2618,
-    "snaps_def": 559.0,
-    "pct_cap": null,
-    "epa_jugada_enc": null,
-    "grupo": "DB",
-    "ritmo_17": 17.3423
    }
   ]
  },
@@ -3544,31 +3544,31 @@
    "k": 463.4729
   },
   "QB": {
-   "media": 0.0606,
+   "media": 0.0607,
    "sd_jugada": 1.3488,
    "sd_real": 0.1008,
-   "k": 178.9773
+   "k": 179.2085
   },
   "RB": {
    "media": -0.0406,
-   "sd_jugada": 0.8662,
-   "sd_real": 0.0541,
-   "k": 256.0476
+   "sd_jugada": 0.8661,
+   "sd_real": 0.0542,
+   "k": 255.7476
   },
   "TE": {
-   "media": 0.1941,
-   "sd_jugada": 1.3268,
-   "sd_real": 0.1097,
-   "k": 146.2152
+   "media": 0.1938,
+   "sd_jugada": 1.3241,
+   "sd_real": 0.11,
+   "k": 144.8501
   },
   "WR": {
-   "media": 0.2096,
-   "sd_jugada": 1.426,
+   "media": 0.2098,
+   "sd_jugada": 1.4261,
    "sd_real": 0.102,
-   "k": 195.3026
+   "k": 195.6551
   }
  },
- "n_jugadas": 545389,
+ "n_jugadas": 545984,
  "robustez": [
   {
    "titulares": {
