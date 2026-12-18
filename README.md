@@ -35,7 +35,10 @@ Todo corre dentro de Docker (`Dockerfile`, `correr.sh`) en GitHub Actions (`.git
 docker build -t nfl-novatos .
 docker run --rm -v "$PWD/data:/app/data" -v "$PWD/resultados:/app/resultados" -v "$PWD/publicado:/app/publicado" nfl-novatos
 shiny run app.py
+python tests/humo_app.py   # abre la app en un navegador sin pantalla y falla si una pestaña muestra un error o deja una gráfica sin dibujar
 ```
+
+El flujo «App» repite esa prueba de humo cada vez que cambian la app o los resultados que lee.
 
 ## Lo que no hace
 

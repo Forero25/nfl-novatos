@@ -5,3 +5,4 @@ dbt/dbt_packages/
 __pycache__/
 *.pyc
 .pytest_cache/
+app_humo.log
