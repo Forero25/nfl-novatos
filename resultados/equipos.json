@@ -69,7 +69,7 @@
    {
     "temporada": 2026,
     "ataque": 0.1013,
-    "defensa": 0.1023
+    "defensa": 0.1025
    }
   ],
   "qb_titular": [
@@ -153,9 +153,9 @@
    },
    {
     "temporada": 2026,
-    "partidos": 416,
+    "partidos": 418,
     "con_qb_novato": 11,
-    "pct": 0.0264
+    "pct": 0.0263
    }
   ]
  },

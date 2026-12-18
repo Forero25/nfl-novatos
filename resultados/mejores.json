@@ -17,7 +17,7 @@
    "epa_destacado": null,
    "snaps_def": null,
    "pct_cap": 0.032,
-   "epa_jugada_enc": 0.185,
+   "epa_jugada_enc": 0.1851,
    "grupo": "QB",
    "percentil_temporada": 0.9118
   },
@@ -248,7 +248,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.004,
-   "epa_jugada_enc": 0.1007,
+   "epa_jugada_enc": 0.1009,
    "grupo": "RB",
    "percentil_temporada": 0.9937
   },
@@ -416,7 +416,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.029,
-   "epa_jugada_enc": 0.0236,
+   "epa_jugada_enc": 0.0237,
    "grupo": "RB",
    "percentil_temporada": 0.9882
   },
@@ -437,7 +437,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.004,
-   "epa_jugada_enc": 0.0404,
+   "epa_jugada_enc": 0.0406,
    "grupo": "RB",
    "percentil_temporada": 0.972
   },
@@ -458,7 +458,7 @@
    "epa_destacado": null,
    "snaps_def": 0.0,
    "pct_cap": 0.004,
-   "epa_jugada_enc": 0.2801,
+   "epa_jugada_enc": 0.2802,
    "grupo": "WR",
    "percentil_temporada": 0.9717
   },
@@ -545,7 +545,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.032,
-    "epa_jugada_enc": 0.185,
+    "epa_jugada_enc": 0.1851,
     "grupo": "QB"
    },
    {
@@ -707,7 +707,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.1007,
+    "epa_jugada_enc": 0.1009,
     "grupo": "RB"
    },
    {
@@ -727,7 +727,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.0236,
+    "epa_jugada_enc": 0.0237,
     "grupo": "RB"
    },
    {
@@ -747,7 +747,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0404,
+    "epa_jugada_enc": 0.0406,
     "grupo": "RB"
    },
    {
@@ -767,7 +767,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0504,
+    "epa_jugada_enc": 0.0507,
     "grupo": "RB"
    },
    {
@@ -787,7 +787,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0119,
+    "epa_jugada_enc": 0.012,
     "grupo": "RB"
    },
    {
@@ -807,7 +807,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.006,
-    "epa_jugada_enc": 0.0237,
+    "epa_jugada_enc": 0.0239,
     "grupo": "RB"
    },
    {
@@ -827,7 +827,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0237,
+    "epa_jugada_enc": 0.0238,
     "grupo": "RB"
    },
    {
@@ -847,7 +847,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.0257,
+    "epa_jugada_enc": 0.0258,
     "grupo": "RB"
    }
   ],
@@ -889,7 +889,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.2801,
+    "epa_jugada_enc": 0.2802,
     "grupo": "WR"
    },
    {
@@ -949,7 +949,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.3173,
+    "epa_jugada_enc": 0.3174,
     "grupo": "WR"
    },
    {
@@ -969,7 +969,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.3181,
+    "epa_jugada_enc": 0.3182,
     "grupo": "WR"
    },
    {
@@ -989,7 +989,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.298,
+    "epa_jugada_enc": 0.2981,
     "grupo": "WR"
    },
    {
@@ -1111,7 +1111,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.2278,
+    "epa_jugada_enc": 0.2279,
     "grupo": "TE"
    },
    {
@@ -1215,7 +1215,7 @@
     "epa_destacado": null,
     "snaps_def": null,
     "pct_cap": 0.032,
-    "epa_jugada_enc": 0.185,
+    "epa_jugada_enc": 0.1851,
     "grupo": "QB"
    },
    {
@@ -1357,7 +1357,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.1007,
+    "epa_jugada_enc": 0.1009,
     "grupo": "RB"
    },
    {
@@ -1377,7 +1377,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0504,
+    "epa_jugada_enc": 0.0507,
     "grupo": "RB"
    },
    {
@@ -1397,7 +1397,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0404,
+    "epa_jugada_enc": 0.0406,
     "grupo": "RB"
    },
    {
@@ -1417,7 +1417,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.0257,
+    "epa_jugada_enc": 0.0258,
     "grupo": "RB"
    },
    {
@@ -1437,7 +1437,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.006,
-    "epa_jugada_enc": 0.0237,
+    "epa_jugada_enc": 0.0239,
     "grupo": "RB"
    },
    {
@@ -1457,7 +1457,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.0237,
+    "epa_jugada_enc": 0.0238,
     "grupo": "RB"
    },
    {
@@ -1477,7 +1477,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.0236,
+    "epa_jugada_enc": 0.0237,
     "grupo": "RB"
    },
    {
@@ -1497,7 +1497,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.003,
-    "epa_jugada_enc": 0.0154,
+    "epa_jugada_enc": 0.0156,
     "grupo": "RB"
    }
   ],
@@ -1519,7 +1519,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.3173,
+    "epa_jugada_enc": 0.3174,
     "grupo": "WR"
    },
    {
@@ -1539,7 +1539,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.005,
-    "epa_jugada_enc": 0.3059,
+    "epa_jugada_enc": 0.306,
     "grupo": "WR"
    },
    {
@@ -1599,7 +1599,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.029,
-    "epa_jugada_enc": 0.298,
+    "epa_jugada_enc": 0.2981,
     "grupo": "WR"
    },
    {
@@ -1659,7 +1659,7 @@
     "epa_destacado": null,
     "snaps_def": 0.0,
     "pct_cap": 0.004,
-    "epa_jugada_enc": 0.2893,
+    "epa_jugada_enc": 0.2894,
     "grupo": "WR"
    }
   ],
@@ -3110,7 +3110,7 @@
   }
  },
  "clase_2026": {
-  "partidos_jugados": 13,
+  "partidos_jugados": 14,
   "ofensivos": [
    {
     "temporada": 2026,
@@ -3123,15 +3123,15 @@
     "epa": 21.1315,
     "epa_jugada": 0.1704,
     "tasa_exito": 0.5081,
-    "valor_reemplazo": 31.1231,
-    "participacion": 0.4069,
+    "valor_reemplazo": 30.7409,
+    "participacion": 0.3777,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": 0.0283,
+    "pct_cap": 0.003,
+    "epa_jugada_enc": 0.0285,
     "grupo": "RB",
-    "ritmo_17": 40.6995
+    "ritmo_17": 37.3282
    },
    {
     "temporada": 2026,
@@ -3144,15 +3144,15 @@
     "epa": 31.6586,
     "epa_jugada": 0.3725,
     "tasa_exito": 0.5529,
-    "valor_reemplazo": 21.5147,
-    "participacion": 0.6653,
+    "valor_reemplazo": 21.6319,
+    "participacion": 0.6174,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.027,
     "epa_jugada_enc": 0.2591,
     "grupo": "WR",
-    "ritmo_17": 28.1346
+    "ritmo_17": 26.2673
    },
    {
     "temporada": 2026,
@@ -3165,15 +3165,15 @@
     "epa": 4.4055,
     "epa_jugada": 0.0296,
     "tasa_exito": 0.4295,
-    "valor_reemplazo": 16.4116,
-    "participacion": 0.3963,
+    "valor_reemplazo": 15.9523,
+    "participacion": 0.3678,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": -0.0148,
+    "pct_cap": 0.004,
+    "epa_jugada_enc": -0.0147,
     "grupo": "RB",
-    "ritmo_17": 21.4613
+    "ritmo_17": 19.3707
    },
    {
     "temporada": 2026,
@@ -3186,15 +3186,15 @@
     "epa": 15.3785,
     "epa_jugada": 0.5303,
     "tasa_exito": 0.4828,
-    "valor_reemplazo": 11.9177,
-    "participacion": 0.302,
+    "valor_reemplazo": 11.9576,
+    "participacion": 0.2802,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.01,
     "epa_jugada_enc": 0.2512,
     "grupo": "WR",
-    "ritmo_17": 15.5846
+    "ritmo_17": 14.52
    },
    {
     "temporada": 2026,
@@ -3207,15 +3207,15 @@
     "epa": 16.6399,
     "epa_jugada": 0.3328,
     "tasa_exito": 0.54,
-    "valor_reemplazo": 10.6729,
-    "participacion": 0.591,
+    "valor_reemplazo": 10.7418,
+    "participacion": 0.5484,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.004,
     "epa_jugada_enc": 0.2349,
     "grupo": "WR",
-    "ritmo_17": 13.9569
+    "ritmo_17": 13.0437
    },
    {
     "temporada": 2026,
@@ -3228,15 +3228,36 @@
     "epa": 16.2127,
     "epa_jugada": 0.2844,
     "tasa_exito": 0.5439,
-    "valor_reemplazo": 9.4104,
-    "participacion": 0.5674,
+    "valor_reemplazo": 9.4889,
+    "participacion": 0.5265,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.004,
     "epa_jugada_enc": 0.2267,
     "grupo": "WR",
-    "ritmo_17": 12.3059
+    "ritmo_17": 11.5223
+   },
+   {
+    "temporada": 2026,
+    "nombre": "Kaelon Black",
+    "posicion": "RB",
+    "equipo": "SF",
+    "pick": 90,
+    "ronda": 3,
+    "jugadas": 121.0,
+    "epa": -2.2251,
+    "epa_jugada": -0.0184,
+    "tasa_exito": 0.4215,
+    "valor_reemplazo": 7.1518,
+    "participacion": 0.2649,
+    "jugadas_destacadas": null,
+    "epa_destacado": null,
+    "snaps_def": 0.0,
+    "pct_cap": 0.004,
+    "epa_jugada_enc": -0.0335,
+    "grupo": "RB",
+    "ritmo_17": 8.6843
    },
    {
     "temporada": 2026,
@@ -3249,15 +3270,15 @@
     "epa": 1.2386,
     "epa_jugada": 0.0191,
     "tasa_exito": 0.4462,
-    "valor_reemplazo": 6.4762,
-    "participacion": 0.1875,
+    "valor_reemplazo": 6.2758,
+    "participacion": 0.1741,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.003,
     "epa_jugada_enc": -0.0285,
     "grupo": "RB",
-    "ritmo_17": 8.4688
+    "ritmo_17": 7.6206
    },
    {
     "temporada": 2026,
@@ -3270,15 +3291,15 @@
     "epa": 11.1329,
     "epa_jugada": 0.2651,
     "tasa_exito": 0.5238,
-    "valor_reemplazo": 6.1206,
-    "participacion": 0.4695,
+    "valor_reemplazo": 6.1785,
+    "participacion": 0.4357,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.003,
     "epa_jugada_enc": 0.2196,
     "grupo": "WR",
-    "ritmo_17": 8.0039
+    "ritmo_17": 7.5025
    },
    {
     "temporada": 2026,
@@ -3291,36 +3312,15 @@
     "epa": 13.6583,
     "epa_jugada": 0.2134,
     "tasa_exito": 0.5156,
-    "valor_reemplazo": 6.0205,
-    "participacion": 0.5709,
+    "valor_reemplazo": 6.1088,
+    "participacion": 0.5298,
     "jugadas_destacadas": null,
     "epa_destacado": null,
     "snaps_def": 0.0,
-    "pct_cap": null,
+    "pct_cap": 0.004,
     "epa_jugada_enc": 0.2107,
     "grupo": "WR",
-    "ritmo_17": 7.873
-   },
-   {
-    "temporada": 2026,
-    "nombre": "Zavion Thomas",
-    "posicion": "WR",
-    "equipo": "CHI",
-    "pick": 89,
-    "ronda": 3,
-    "jugadas": 18.0,
-    "epa": 8.067,
-    "epa_jugada": 0.4482,
-    "tasa_exito": 0.6111,
-    "valor_reemplazo": 5.9189,
-    "participacion": 0.1592,
-    "jugadas_destacadas": null,
-    "epa_destacado": null,
-    "snaps_def": 0.0,
-    "pct_cap": null,
-    "epa_jugada_enc": 0.2299,
-    "grupo": "WR",
-    "ritmo_17": 7.74
+    "ritmo_17": 7.4178
    }
   ],
   "defensivos": [
@@ -3336,14 +3336,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.7301,
+    "participacion": 0.6781,
     "jugadas_destacadas": 21,
     "epa_destacado": 25.5462,
     "snaps_def": 615.0,
-    "pct_cap": null,
+    "pct_cap": 0.031,
     "epa_jugada_enc": null,
     "grupo": "DL",
-    "ritmo_17": 33.4065
+    "ritmo_17": 31.0204
    },
    {
     "temporada": 2026,
@@ -3357,14 +3357,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.9271,
+    "participacion": 0.8611,
     "jugadas_destacadas": 13,
     "epa_destacado": 18.9348,
     "snaps_def": 781.0,
-    "pct_cap": null,
+    "pct_cap": 0.011,
     "epa_jugada_enc": null,
     "grupo": "DB",
-    "ritmo_17": 24.7608
+    "ritmo_17": 22.9922
    },
    {
     "temporada": 2026,
@@ -3378,14 +3378,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8808,
+    "participacion": 0.8181,
     "jugadas_destacadas": 9,
     "epa_destacado": 18.3084,
     "snaps_def": 742.0,
-    "pct_cap": null,
+    "pct_cap": 0.011,
     "epa_jugada_enc": null,
     "grupo": "DB",
-    "ritmo_17": 23.9418
+    "ritmo_17": 22.2316
    },
    {
     "temporada": 2026,
@@ -3399,14 +3399,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.9675,
+    "participacion": 0.8986,
     "jugadas_destacadas": 12,
     "epa_destacado": 17.5004,
     "snaps_def": 815.0,
-    "pct_cap": null,
+    "pct_cap": 0.007,
     "epa_jugada_enc": null,
     "grupo": "LB",
-    "ritmo_17": 22.8852
+    "ritmo_17": 21.2505
    },
    {
     "temporada": 2026,
@@ -3420,14 +3420,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.9877,
+    "participacion": 0.9173,
     "jugadas_destacadas": 18,
     "epa_destacado": 17.411,
     "snaps_def": 832.0,
-    "pct_cap": null,
+    "pct_cap": 0.029,
     "epa_jugada_enc": null,
     "grupo": "LB",
-    "ritmo_17": 22.7682
+    "ritmo_17": 21.1419
    },
    {
     "temporada": 2026,
@@ -3441,14 +3441,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.8607,
+    "participacion": 0.7994,
     "jugadas_destacadas": 13,
     "epa_destacado": 17.3879,
     "snaps_def": 725.0,
-    "pct_cap": null,
+    "pct_cap": 0.005,
     "epa_jugada_enc": null,
     "grupo": "DB",
-    "ritmo_17": 22.738
+    "ritmo_17": 21.1138
    },
    {
     "temporada": 2026,
@@ -3462,14 +3462,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.9841,
+    "participacion": 0.914,
     "jugadas_destacadas": 14,
     "epa_destacado": 16.249,
     "snaps_def": 829.0,
-    "pct_cap": null,
+    "pct_cap": 0.021,
     "epa_jugada_enc": null,
     "grupo": "LB",
-    "ritmo_17": 21.2487
+    "ritmo_17": 19.7309
    },
    {
     "temporada": 2026,
@@ -3483,14 +3483,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.7977,
+    "participacion": 0.7409,
     "jugadas_destacadas": 13,
     "epa_destacado": 15.547,
     "snaps_def": 672.0,
-    "pct_cap": null,
+    "pct_cap": 0.006,
     "epa_jugada_enc": null,
     "grupo": "LB",
-    "ritmo_17": 20.3307
+    "ritmo_17": 18.8785
    },
    {
     "temporada": 2026,
@@ -3504,14 +3504,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.4238,
+    "participacion": 0.3936,
     "jugadas_destacadas": 9,
     "epa_destacado": 15.5445,
     "snaps_def": 357.0,
-    "pct_cap": null,
+    "pct_cap": 0.006,
     "epa_jugada_enc": null,
     "grupo": "DL",
-    "ritmo_17": 20.3274
+    "ritmo_17": 18.8754
    },
    {
     "temporada": 2026,
@@ -3525,14 +3525,14 @@
     "epa_jugada": null,
     "tasa_exito": null,
     "valor_reemplazo": null,
-    "participacion": 0.4048,
+    "participacion": 0.376,
     "jugadas_destacadas": 8,
     "epa_destacado": 14.7363,
     "snaps_def": 341.0,
-    "pct_cap": null,
+    "pct_cap": 0.003,
     "epa_jugada_enc": null,
     "grupo": "DB",
-    "ritmo_17": 19.2705
+    "ritmo_17": 17.894
    }
   ]
  },
@@ -3547,28 +3547,28 @@
    "media": 0.0607,
    "sd_jugada": 1.3488,
    "sd_real": 0.1008,
-   "k": 179.2085
+   "k": 179.1808
   },
   "RB": {
    "media": -0.0406,
    "sd_jugada": 0.8661,
-   "sd_real": 0.0542,
-   "k": 255.7476
+   "sd_real": 0.0543,
+   "k": 254.8615
   },
   "TE": {
    "media": 0.1938,
-   "sd_jugada": 1.3241,
+   "sd_jugada": 1.324,
    "sd_real": 0.11,
-   "k": 144.8501
+   "k": 144.8447
   },
   "WR": {
    "media": 0.2098,
    "sd_jugada": 1.4261,
    "sd_real": 0.102,
-   "k": 195.6551
+   "k": 195.4201
   }
  },
- "n_jugadas": 545984,
+ "n_jugadas": 546116,
  "robustez": [
   {
    "titulares": {
