@@ -77,3 +77,56 @@ def test_validar_deja_vacio_al_ganador_que_no_aparece():
                        "nombre": ["Jugador Inexistente", "Chase Young"]})
     v = validar(_novatos(), pr)["ofensivo"]
     assert v["filas"][0]["puesto"] is None and v["n"] == 1 and v["mediana_puesto"] is None
+
+
+def _pagina(n_ofensivo=16, n_defensivo=16):
+    def seccion(nombre, n):
+        filas = "".join(f"|-\n| [[{2010 + i} NFL season|{2010 + i}]] || [[Jugador {nombre} {i}]] || [[Equipo]]\n" for i in range(n))
+        return f"==={nombre}===\n{{| class=\"wikitable\"\n! Season !! Player !! Team\n{filas}|}}\n"
+    return "==Winners==\n" + seccion("Offensive", n_ofensivo) + seccion("Defensive", n_defensivo) + "==See also==\n"
+
+
+def test_main_escribe_las_dos_secciones(tmp_path):
+    salida = tmp_path / "entradas" / "premios.csv"
+    premios.main(salida, wikitexto=lambda titulo: _pagina())
+    d = pd.read_csv(salida)
+    assert list(d.columns) == ["premio", "temporada", "nombre"]
+    assert d.premio.value_counts().to_dict() == {"ofensivo": 16, "defensivo": 16}
+    assert d.iloc[-1].tolist() == ["defensivo", 2025, "Jugador Defensive 15"]
+    assert not list(salida.parent.glob("*.parcial"))
+
+
+def test_main_no_toca_el_archivo_si_falta_una_seccion(tmp_path):
+    salida = tmp_path / "premios.csv"
+    salida.write_text("premio,temporada,nombre\nofensivo,2010,Sam Bradford\n")
+    import pytest
+    with pytest.raises(SystemExit, match="pocos ganadores en Defensive"):
+        premios.main(salida, wikitexto=lambda titulo: _pagina(n_defensivo=3))
+    assert salida.read_text() == "premio,temporada,nombre\nofensivo,2010,Sam Bradford\n"
+
+
+def test_wikitexto_reintenta_un_503(monkeypatch):
+    import io
+    import json
+    import urllib.error
+    respuestas = iter([urllib.error.HTTPError("u", 503, "no", {}, None),
+                       io.BytesIO(json.dumps({"parse": {"wikitext": "texto"}}).encode())])
+
+    def urlopen(req, timeout):
+        r = next(respuestas)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    monkeypatch.setattr(premios.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(premios.time, "sleep", lambda s: None)
+    assert premios.wikitexto("AP NFL Offensive Rookie of the Year") == "texto"
+
+
+def test_wikitexto_se_detiene_si_la_api_responde_con_error(monkeypatch):
+    import io
+    import json
+    import pytest
+    monkeypatch.setattr(premios.urllib.request, "urlopen",
+                        lambda req, timeout: io.BytesIO(json.dumps({"error": {"code": "missingtitle"}}).encode()))
+    with pytest.raises(SystemExit, match="missingtitle"):
+        premios.wikitexto("Página que no existe")
