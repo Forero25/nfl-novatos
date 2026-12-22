@@ -43,10 +43,10 @@ def datos() -> pd.DataFrame:
 
 def modelos() -> dict:
     return {
-        "Solo draft (logística)": (DRAFT, lambda: make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=2000))),
-        "Draft + novato (logística)": (DRAFT + NOVATO, lambda: make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=2000))),
+        "Solo draft (logística)": (DRAFT, lambda: make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000))),
+        "Draft + novato (logística)": (DRAFT + NOVATO, lambda: make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000))),
         "Draft + novato (boosting)": (DRAFT + NOVATO, lambda: HistGradientBoostingClassifier(max_depth=3, learning_rate=0.05, max_iter=300, l2_regularization=1.0, random_state=0)),
-        "Solo novato (logística)": (NOVATO + [f"g_{g}" for g in GRUPOS], lambda: make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=2000))),
+        "Solo novato (logística)": (NOVATO + [f"g_{g}" for g in GRUPOS], lambda: make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000))),
     }
 
 
