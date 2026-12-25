@@ -56,10 +56,10 @@ def test_la_evaluacion_no_mira_el_futuro():
 
 
 def test_resultados_coherentes():
-    m = json.loads((RES / "mejores.json").read_text())
+    m = json.loads((RES / "mejores.json").read_text(encoding="utf-8"))
     assert m["ofensivos"][0]["nombre"] == "Robert Griffin III"
     assert m["validacion"]["ofensivo"]["n"] == 16 and m["validacion"]["defensivo"]["n"] == 16
-    p = json.loads((RES / "prediccion.json").read_text())
+    p = json.loads((RES / "prediccion.json").read_text(encoding="utf-8"))
     met = {x["modelo"]: x for x in p["metricas"]}
     assert met["Draft + novato (logística)"]["auc"] > met["Solo draft (logística)"]["auc"]
     assert p["dif_auc_novato_vs_draft"]["ic_bajo"] > 0

@@ -86,7 +86,7 @@ def main(salida: Path = SALIDA, wikitexto=wikitexto) -> None:
     datos = filas(wikitexto(PAGINA))
     salida.parent.mkdir(exist_ok=True)
     temporal = salida.with_suffix(".parcial")
-    with open(temporal, "w", newline="") as f:
+    with open(temporal, "w", newline="", encoding="utf-8") as f:  # analisis/mejores.py lo lee en UTF-8
         w = csv.writer(f); w.writerow(["premio", "temporada", "nombre"])
         w.writerows(datos)
     temporal.replace(salida)

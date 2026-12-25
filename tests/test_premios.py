@@ -96,13 +96,21 @@ def test_main_escribe_las_dos_secciones(tmp_path):
     assert not list(salida.parent.glob("*.parcial"))
 
 
+def test_main_escribe_en_utf8_los_nombres_con_tildes(tmp_path):
+    """El CSV se escribe en UTF-8 sea cual sea la codificación del sistema: analisis/mejores.py lo lee así."""
+    salida = tmp_path / "premios.csv"
+    premios.main(salida, wikitexto=lambda titulo: _pagina().replace("Jugador Offensive 3", "José Ñúñez"))
+    assert "ofensivo,2013,José Ñúñez".encode("utf-8") in salida.read_bytes()
+    assert (pd.read_csv(salida).nombre == "José Ñúñez").sum() == 1
+
+
 def test_main_no_toca_el_archivo_si_falta_una_seccion(tmp_path):
     salida = tmp_path / "premios.csv"
-    salida.write_text("premio,temporada,nombre\nofensivo,2010,Sam Bradford\n")
+    salida.write_text("premio,temporada,nombre\nofensivo,2010,Sam Bradford\n", encoding="utf-8")
     import pytest
     with pytest.raises(SystemExit, match="pocos ganadores en Defensive"):
         premios.main(salida, wikitexto=lambda titulo: _pagina(n_defensivo=3))
-    assert salida.read_text() == "premio,temporada,nombre\nofensivo,2010,Sam Bradford\n"
+    assert salida.read_text(encoding="utf-8") == "premio,temporada,nombre\nofensivo,2010,Sam Bradford\n"
 
 
 def test_wikitexto_reintenta_un_503(monkeypatch):
