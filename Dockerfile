@@ -8,5 +8,7 @@ COPY analisis analisis
 COPY tests tests
 COPY entradas entradas
 COPY correr.sh .
+# tests/test_readme.py compara las cifras del README con resultados/*.json
+COPY README.md .
 ENV NFL_RAW=/app/data/raw NFL_DB=/app/data/nfl.duckdb PYTHONWARNINGS=ignore
 CMD ["bash", "correr.sh"]
